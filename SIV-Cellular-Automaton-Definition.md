@@ -30,7 +30,7 @@ The algorithm effectively ends once all positions have a value too small to divi
 </table>
 
 <p>
-Divide the 32 between his position and his neighboring positions (up, down, left, right and center).<br/>
+Divide the 32 between its position and its neighboring positions (up, down, left, right and center).<br/>
 &nbsp;32/5 = 6<br/>
 Place the result at each position, and add the remaining 2 to the center value.<br/>
 &nbsp;6+2 = 8</p>
