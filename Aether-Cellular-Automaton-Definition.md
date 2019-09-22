@@ -300,7 +300,7 @@ The list is empty.
 <br/>]</strong></p>
 </li>
 <li>
-In this case the list is not empty, so jump back to step 3.
+In this case the list is not empty, so jump back to action 3.
 </li>
 </ol>
 <ol start='3'>
