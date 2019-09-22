@@ -15,7 +15,7 @@ This value is transferred between neighboring positions (von Neumann) following 
 <li>If the list is not empty jump back to action 3. Note that the value of the current position may be smaller while the values of the remaining neighbors in the list has not changed. Only their temporary values may be bigger.</li>
 </ol>
 <p>The values of the positions at the next step result from adding to each position's remaining value the value transferred to them by their neighbors.</p>
-<p>Note that, because the value transferred to a neighbor depends on the values of the other neighbors, it is not enough to know the value of a position and that of its von Neumann neighbors at a given step to know the value this position will have at the next step.</p>
+<p>Note that the value transferred to a neighbor depends on the values of the other neighbors. For this reason, it is not enough to know the value of a position and its von Neumann neighborhood at a given step to know the value this position will have at the next step.</p>
 
 <h2>2D Example:</h2>
 
