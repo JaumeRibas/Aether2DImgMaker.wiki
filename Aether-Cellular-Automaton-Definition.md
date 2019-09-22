@@ -36,11 +36,21 @@ This value is transferred between neighboring positions (von Neumann) following 
 <ol>
 <li>
 <p>Make a list of von Neumann neighbors with smaller value. In this example, all four neighbors have smaller value (<strong>0</strong>):</p>
-<p><strong>[{dir: UP, value: 0}, {dir: DOWN, value: 0}, {dir: LEFT, value: 0}, {dir: RIGHT, value: 0}]</strong></p>
+<p><strong>[
+<br/>{dir: UP, value: 0},
+<br/>{dir: DOWN, value: 0},
+<br/>{dir: LEFT, value: 0},
+<br/>{dir: RIGHT, value: 0}
+<br/>]</strong></p>
 </li>
 <li>
 <p>Create temp values:</p>
-<p><strong>[{dir: UP, value: 0, tempValue: 0}, {dir: DOWN, value: 0, tempValue: 0}, {dir: LEFT, value: 0, tempValue: 0}, {dir: RIGHT, value: 0, tempValue: 0}]</strong></p>
+<p><strong>[
+<br/>{dir: UP, value: 0, tempValue: 0},
+<br/>{dir: DOWN, value: 0, tempValue: 0},
+<br/>{dir: LEFT, value: 0, tempValue: 0},
+<br/>{dir: RIGHT, value: 0, tempValue: 0}
+<br/>]</strong></p>
 </li>
 <li>
 <p>Compare the current position's value (<strong>101</strong>) with the biggest from the list (<strong>0</strong>):</p>
