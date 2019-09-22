@@ -66,7 +66,12 @@ This value is transferred between neighboring positions (von Neumann) following 
 </li>
 <li>
 <p>Add the quotient (<strong>20</strong>) to the neighbors' temp values:</p>
-<p><strong>[{dir: UP, value: 0, tempValue: 20}, {dir: DOWN, value: 0, tempValue: 20}, {dir: LEFT, value: 0, tempValue: 20}, {dir: RIGHT, value: 0, tempValue: 20}]</strong></p>
+<p><strong>[
+<br/>{dir: UP, value: 0, tempValue: 20},
+<br/>{dir: DOWN, value: 0, tempValue: 20},
+<br/>{dir: LEFT, value: 0, tempValue: 20},
+<br/>{dir: RIGHT, value: 0, tempValue: 20}
+<br/>]</strong></p>
 </li>
 <li>
 <p>Add the quotient to the current position's value:</p>
@@ -74,9 +79,12 @@ This value is transferred between neighboring positions (von Neumann) following 
 </li>
 <li>
 <p>Transfer to the neighbors with value equal to the largest in the list (<strong>0</strong>) their corresponding temp values:</p>
-<p><strong>UP +20, DOWN +20, LEFT +20, RIGHT +20</strong></p>
+<p><strong>UP +20,
+<br/>DOWN +20,
+<br/>LEFT +20,
+<br/>RIGHT +20</strong></p>
 <p>Remove them from the list:</p>
-<p><strong>[]</strong></p>
+<p><strong>[ ]</strong></p>
 </li>
 <li>
 The list is empty.
