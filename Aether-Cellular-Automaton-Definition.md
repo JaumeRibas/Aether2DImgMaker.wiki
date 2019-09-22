@@ -248,11 +248,21 @@ The list is empty.
 <ol>
 <li>
 <p>In this case all neighbors are smaller but with two different values</p>
-<p><strong>[{dir: UP, value: 0}, {dir: DOWN, value: 5}, {dir: LEFT, value: 0}, {dir: RIGHT, value: 5}]</strong></p>
+<p><strong>[
+<br/>{dir: UP, value: 0},
+<br/>{dir: DOWN, value: 5},
+<br/>{dir: LEFT, value: 0},
+<br/>{dir: RIGHT, value: 5}
+<br/>]</strong></p>
 </li>
 <li>
 <p>Create temp values:</p>
-<p><strong>[{dir: UP, value: 0, tempValue: 0}, {dir: DOWN, value: 5, tempValue: 0}, {dir: LEFT, value: 0, tempValue: 0}, {dir: RIGHT, value: 5, tempValue: 0}]</strong></p>
+<p><strong>[
+<br/>{dir: UP, value: 0, tempValue: 0},
+<br/>{dir: DOWN, value: 5, tempValue: 0},
+<br/>{dir: LEFT, value: 0, tempValue: 0},
+<br/>{dir: RIGHT, value: 5, tempValue: 0}
+<br/>]</strong></p>
 </li>
 <li>
 <p>Compare the current position's value (<strong>10</strong>) with the biggest from the list (<strong>5</strong>):</p>
@@ -268,7 +278,12 @@ The list is empty.
 </li>
 <li>
 <p>Add the quotient (<strong>1</strong>) to the neighbors' temp values:</p>
-<p><strong>[{dir: UP, value: 0, tempValue: 1}, {dir: DOWN, value: 5, tempValue: 1}, {dir: LEFT, value: 0, tempValue: 1}, {dir: RIGHT, value: 5, tempValue: 1}]</strong></p>
+<p><strong>[
+<br/>{dir: UP, value: 0, tempValue: 1},
+<br/>{dir: DOWN, value: 5, tempValue: 1},
+<br/>{dir: LEFT, value: 0, tempValue: 1},
+<br/>{dir: RIGHT, value: 5, tempValue: 1}
+<br/>]</strong></p>
 </li>
 <li>
 <p>Add the quotient to the current position's value:</p>
@@ -276,9 +291,13 @@ The list is empty.
 </li>
 <li>
 <p>Transfer to the neighbors with value equal to the largest in the list (<strong>5</strong>) their corresponding temp values:</p>
-<p><strong>DOWN +1, RIGHT +1</strong></p>
+<p><strong>DOWN +1,
+<br/>RIGHT +1</strong></p>
 <p>Remove them from the list:</p>
-<p><strong>[{dir: UP, value: 0, tempValue: 1}, {dir: LEFT, value: 0, tempValue: 1}]</strong></p>
+<p><strong>[
+<br/>{dir: UP, value: 0, tempValue: 1},
+<br/>{dir: LEFT, value: 0, tempValue: 1}
+<br/>]</strong></p>
 </li>
 <li>
 In this case the list is not empty, so jump back to step 3.
@@ -299,7 +318,10 @@ In this case the list is not empty, so jump back to step 3.
 </li>
 <li>
 <p>Add the quotient (<strong>2</strong>) to the neighbors' temp values:</p>
-<p><strong>[{dir: UP, value: 0, tempValue: 3}, {dir: LEFT, value: 0, tempValue: 3}]</strong></p>
+<p><strong>[
+<br/>{dir: UP, value: 0, tempValue: 3},
+<br/>{dir: LEFT, value: 0, tempValue: 3}
+<br/>]</strong></p>
 </li>
 <li>
 <p>Add the quotient to the current position's value:</p>
@@ -307,9 +329,10 @@ In this case the list is not empty, so jump back to step 3.
 </li>
 <li>
 <p>Transfer to the neighbors with value equal to the largest in the list (<strong>0</strong>) their corresponding temp values:</p>
-<p><strong>UP +3, LEFT +3</strong></p>
+<p><strong>UP +3,
+<br/>LEFT +3</strong></p>
 <p>Remove them from the list:</p>
-<p><strong>[]</strong></p>
+<p><strong>[ ]</strong></p>
 </li>
 <li>
 The list is empty.
