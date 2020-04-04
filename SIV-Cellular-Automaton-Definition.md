@@ -6,7 +6,7 @@
 Every step, the value of each position is divided between itself and its von Neumann neighbors.
 This division is an integer division, and its remainder is left at that given position.
 The values that collide are added up.
-The algorithm effectively ends once all positions have a value too small to divide.</p>
+The algorithm effectively ends once all positions have a value too low to divide.</p>
 
 <h2>2D Example:</h2>
 
@@ -53,7 +53,7 @@ The new value at any given position results from adding up the quotient of the d
 of its four neighbors, the quotient of its own division and the remainder of its own division.<br/>
 For example, for the center position:<br/> 
 &nbsp;4*6/5 + 8/5 + 8%5 = 4 + 1 + 3 = 8<br/><br/>
-At this step all values, but the center 8, are smaller than 5.
+At this step all values, but the center 8, are less than 5.
 </p>
 <br/>
 
@@ -71,5 +71,5 @@ At this step all values, but the center 8, are smaller than 5.
 <p>
 Finally, divide the center 8. 
 Add the resulting 1 to its neighbors and leave the remaining 3 plus a 1 at the center.<br/>
-Since all positions now have a value smaller than 5, we consider this the last step.
+Since all positions now have a value less than 5, we consider this the last step.
 </p>
