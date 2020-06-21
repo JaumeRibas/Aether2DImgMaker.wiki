@@ -6,7 +6,7 @@
 Every step, the value of each position is divided between itself and its von Neumann neighbors.
 This division is an integer division, and its remainder is left at that given position.
 The values that collide are added up.
-The algorithm effectively ends once all positions have a value too low to divide.</p>
+The algorithm effectively ends once all positions have a value too small to divide.</p>
 
 <h2>2D Example:</h2>
 
