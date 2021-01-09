@@ -110,7 +110,7 @@ The list is empty.
 <td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
 </tr>
 </table>
-<p>Perform actions again:</p>
+<p>Perform the actions again:</p>
 <p>Top position with value 20:</p>
 <ol>
 <li>
