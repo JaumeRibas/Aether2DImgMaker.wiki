@@ -9,7 +9,7 @@ This value is transferred between neighboring positions (von Neumann) following 
 <li>Create a temporary value for each neighbor in the list initialized to zero.</li>
 <li>Compare the value of the current position with the greatest value from the neighbors in the list.</li>
 <li>Subtract this value difference from the current position's value, and divide it between all neighbors in the list and the current position. If there is any reminder from the division, add it back to the current position's value.</li>
-<li>Add the quotient of this division to the temporary values of each neighbor in the list, not to the neighbor's values.</li>
+<li>Add the quotient of this division to the temporary values of each neighbor in the list.</li>
 <li>Also add the quotient to the current position's value.</li>
 <li>Transfer to the neighbors in the list, with value equal to the greatest value in the list, their corresponding temporary values. And remove them from the list.</li>
 <li>If the list is not empty, jump back to action 3. Note that the value of the current position may be smaller, while the values of the remaining neighbors in the list has not changed. Only their temporary values may be bigger.</li>
