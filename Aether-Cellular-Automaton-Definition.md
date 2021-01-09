@@ -243,7 +243,7 @@ The list is empty.
 </tr>
 </table>
 <p>Note that the corner positions with value 10 received value 5 from two of their neighbors. These values are added up to get the resulting value.</p>
-<p>Perform actions again:</p>
+<p>Perform the actions again:</p>
 <p>Top left corner with value 10:</p>
 <ol>
 <li>
