@@ -114,7 +114,7 @@ The list is empty.
 <p>Top position with value 20:</p>
 <ol>
 <li>
-<p>In this case there are only three neighbors in the list since one neighbor has a value greater than that of the current position (<strong>DOWN: 21</strong>)</p>
+<p>In this case, there are only three neighbors in the list since one neighbor has a value greater than that of the current position (<strong>DOWN: 21</strong>)</p>
 <p><strong>[
 <br/>{dir: UP, value: 0},
 <br/>{dir: LEFT, value: 0},
@@ -221,7 +221,7 @@ The list is empty.
 The list is empty.
 </li>
 </ol>
-<p>In this case the actions have no effect.</p>
+<p>In this case, the actions have no effect.</p>
 <p>The resulting configuration is as follows:</p>
 
 <h3>step 2</h3>
@@ -247,7 +247,7 @@ The list is empty.
 <p>Top left corner with value 10:</p>
 <ol>
 <li>
-<p>In this case all neighbors are smaller but with two different values</p>
+<p>In this case, all neighbors are smaller but with two different values</p>
 <p><strong>[
 <br/>{dir: UP, value: 0},
 <br/>{dir: DOWN, value: 5},
@@ -300,7 +300,7 @@ The list is empty.
 <br/>]</strong></p>
 </li>
 <li>
-In this case the list is not empty, so jump back to action 3.
+In this case, the list is not empty, so jump back to action 3.
 </li>
 </ol>
 <ol start='3'>
