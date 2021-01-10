@@ -1,6 +1,6 @@
 <h1>Aether</h1>
 <p>Cellular automaton in which every position in the grid has an integer value. 
-This value is transferred between neighboring positions (von Neumann) following a set of rules. The total value of the grid is always conserved.</p>
+This value is transferred between neighboring positions following a set of rules. The total value of the grid is always conserved.</p>
 
 <h2>Definition:</h2>
 <p>Each step, the following actions are performed for every position:</p>
