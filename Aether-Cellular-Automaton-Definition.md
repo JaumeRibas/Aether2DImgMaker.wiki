@@ -36,21 +36,31 @@ This value is transferred between neighboring positions following a set of rules
 <ol>
 <li>
 <p>Make a list of von Neumann neighbors with smaller value. In this example, all four neighbors have less value (<strong>0</strong>):</p>
-<p><strong>[
-<br/>{dir: UP, value: 0},
-<br/>{dir: DOWN, value: 0},
-<br/>{dir: LEFT, value: 0},
-<br/>{dir: RIGHT, value: 0}
-<br/>]</strong></p>
+<table>
+<thead>
+<tr><th>Direction</th><th>Value</th></tr>
+</thead>
+<tbody>
+<tr><td>UP</td><td>0</td></tr>
+<tr><td>DOWN</td><td>0</td></tr>
+<tr><td>LEFT</td><td>0</td></tr>
+<tr><td>RIGHT</td><td>0</td></tr>
+</tbody>
+</table>
 </li>
 <li>
 <p>Create temporary values:</p>
-<p><strong>[
-<br/>{dir: UP, value: 0, tempValue: 0},
-<br/>{dir: DOWN, value: 0, tempValue: 0},
-<br/>{dir: LEFT, value: 0, tempValue: 0},
-<br/>{dir: RIGHT, value: 0, tempValue: 0}
-<br/>]</strong></p>
+<table>
+<thead>
+<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+</thead>
+<tbody>
+<tr><td>UP</td><td>0</td><td>0</td></tr>
+<tr><td>DOWN</td><td>0</td><td>0</td></tr>
+<tr><td>LEFT</td><td>0</td><td>0</td></tr>
+<tr><td>RIGHT</td><td>0</td><td>0</td></tr>
+</tbody>
+</table>
 </li>
 <li>
 <p>Compare the current position's value (<strong>101</strong>) with the greatest from the list (<strong>0</strong>):</p>
@@ -66,12 +76,17 @@ This value is transferred between neighboring positions following a set of rules
 </li>
 <li>
 <p>Add the quotient (<strong>20</strong>) to the neighbors' temporary values:</p>
-<p><strong>[
-<br/>{dir: UP, value: 0, tempValue: 20},
-<br/>{dir: DOWN, value: 0, tempValue: 20},
-<br/>{dir: LEFT, value: 0, tempValue: 20},
-<br/>{dir: RIGHT, value: 0, tempValue: 20}
-<br/>]</strong></p>
+<table>
+<thead>
+<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+</thead>
+<tbody>
+<tr><td>UP</td><td>0</td><td>20</td></tr>
+<tr><td>DOWN</td><td>0</td><td>20</td></tr>
+<tr><td>LEFT</td><td>0</td><td>20</td></tr>
+<tr><td>RIGHT</td><td>0</td><td>20</td></tr>
+</tbody>
+</table>
 </li>
 <li>
 <p>Add the quotient to the current position's value:</p>
@@ -84,7 +99,14 @@ This value is transferred between neighboring positions following a set of rules
 <br/>LEFT +20,
 <br/>RIGHT +20</strong></p>
 <p>Remove them from the list:</p>
-<p><strong>[ ]</strong></p>
+<table>
+<thead>
+<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+</thead>
+<tbody>
+<tr><td></td><td></td><td></td></tr>
+</tbody>
+</table>
 </li>
 <li>
 The list is empty.
@@ -115,19 +137,29 @@ The list is empty.
 <ol>
 <li>
 <p>In this case, there are only three neighbors in the list since one neighbor has a value greater than that of the current position (<strong>DOWN: 21</strong>)</p>
-<p><strong>[
-<br/>{dir: UP, value: 0},
-<br/>{dir: LEFT, value: 0},
-<br/>{dir: RIGHT, value: 0}
-<br/>]</strong></p>
+<table>
+<thead>
+<tr><th>Direction</th><th>Value</th></tr>
+</thead>
+<tbody>
+<tr><td>UP</td><td>0</td></tr>
+<tr><td>LEFT</td><td>0</td></tr>
+<tr><td>RIGHT</td><td>0</td></tr>
+</tbody>
+</table>
 </li>
 <li>
 <p>Create temporary values:</p>
-<p><strong>[
-<br/>{dir: UP, value: 0, tempValue: 0},
-<br/>{dir: LEFT, value: 0, tempValue: 0},
-<br/>{dir: RIGHT, value: 0, tempValue: 0}
-<br/>]</strong></p>
+<table>
+<thead>
+<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+</thead>
+<tbody>
+<tr><td>UP</td><td>0</td><td>0</td></tr>
+<tr><td>LEFT</td><td>0</td><td>0</td></tr>
+<tr><td>RIGHT</td><td>0</td><td>0</td></tr>
+</tbody>
+</table>
 </li>
 <li>
 <p>Compare the current position's value (<strong>20</strong>) with the greatest from the list (<strong>0</strong>):</p>
@@ -143,11 +175,16 @@ The list is empty.
 </li>
 <li>
 <p>Add the quotient (<strong>5</strong>) to the neighbors' temporary values:</p>
-<p><strong>[
-<br/>{dir: UP, value: 0, tempValue: 5},
-<br/>{dir: LEFT, value: 0, tempValue: 5},
-<br/>{dir: RIGHT, value: 0, tempValue: 5}
-<br/>]</strong></p>
+<table>
+<thead>
+<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+</thead>
+<tbody>
+<tr><td>UP</td><td>0</td><td>5</td></tr>
+<tr><td>LEFT</td><td>0</td><td>5</td></tr>
+<tr><td>RIGHT</td><td>0</td><td>5</td></tr>
+</tbody>
+</table>
 </li>
 <li>
 <p>Add the quotient to the current position's value:</p>
@@ -159,7 +196,14 @@ The list is empty.
 <br/>LEFT +5,
 <br/>RIGHT +5</strong></p>
 <p>Remove them from the list:</p>
-<p><strong>[ ]</strong></p>
+<table>
+<thead>
+<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+</thead>
+<tbody>
+<tr><td></td><td></td><td></td></tr>
+</tbody>
+</table>
 </li>
 <li>
 The list is empty.
@@ -169,20 +213,30 @@ The list is empty.
 <p>Center position with value 21:</p>
 <ol>
 <li>
-<p><strong>[
-<br/>{dir: UP, value: 20},
-<br/>{dir: DOWN, value: 20},
-<br/>{dir: LEFT, value: 20},
-<br/>{dir: RIGHT, value: 20}
-<br/>]</strong></p>
+<table>
+<thead>
+<tr><th>Direction</th><th>Value</th></tr>
+</thead>
+<tbody>
+<tr><td>UP</td><td>20</td></tr>
+<tr><td>DOWN</td><td>20</td></tr>
+<tr><td>LEFT</td><td>20</td></tr>
+<tr><td>RIGHT</td><td>20</td></tr>
+</tbody>
+</table>
 </li>
 <li>
-<p><strong>[
-<br/>{dir: UP, value: 20, tempValue: 0},
-<br/>{dir: DOWN, value: 20, tempValue: 0},
-<br/>{dir: LEFT, value: 20, tempValue: 0},
-<br/>{dir: RIGHT, value: 20, tempValue: 0}
-<br/>]</strong></p>
+<table>
+<thead>
+<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+</thead>
+<tbody>
+<tr><td>UP</td><td>20</td><td>0</td></tr>
+<tr><td>DOWN</td><td>20</td><td>0</td></tr>
+<tr><td>LEFT</td><td>20</td><td>0</td></tr>
+<tr><td>RIGHT</td><td>20</td><td>0</td></tr>
+</tbody>
+</table>
 </li>
 <li>
 <p><strong>21 - 20 = 1</strong></p>
@@ -197,12 +251,17 @@ The list is empty.
 </li>
 <li>
 <p>Add the quotient (<strong>0</strong>) to the neighbors' temporary values:</p>
-<p><strong>[
-<br/>{dir: UP, value: 20, tempValue: 0},
-<br/>{dir: DOWN, value: 20, tempValue: 0},
-<br/>{dir: LEFT, value: 20, tempValue: 0},
-<br/>{dir: RIGHT, value: 20, tempValue: 0}
-<br/>]</strong></p>
+<table>
+<thead>
+<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+</thead>
+<tbody>
+<tr><td>UP</td><td>20</td><td>0</td></tr>
+<tr><td>DOWN</td><td>20</td><td>0</td></tr>
+<tr><td>LEFT</td><td>20</td><td>0</td></tr>
+<tr><td>RIGHT</td><td>20</td><td>0</td></tr>
+</tbody>
+</table>
 </li>
 <li>
 <p>Add the quotient to the current position's value:</p>
@@ -215,7 +274,14 @@ The list is empty.
 <br/>LEFT +0,
 <br/>RIGHT +0</strong></p>
 <p>Remove them from the list:</p>
-<p><strong>[ ]</strong></p>
+<table>
+<thead>
+<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+</thead>
+<tbody>
+<tr><td></td><td></td><td></td></tr>
+</tbody>
+</table>
 </li>
 <li>
 The list is empty.
@@ -248,21 +314,31 @@ The list is empty.
 <ol>
 <li>
 <p>In this case, all neighbors are smaller but with two different values</p>
-<p><strong>[
-<br/>{dir: UP, value: 0},
-<br/>{dir: DOWN, value: 5},
-<br/>{dir: LEFT, value: 0},
-<br/>{dir: RIGHT, value: 5}
-<br/>]</strong></p>
+<table>
+<thead>
+<tr><th>Direction</th><th>Value</th></tr>
+</thead>
+<tbody>
+<tr><td>UP</td><td>0</td></tr>
+<tr><td>DOWN</td><td>5</td></tr>
+<tr><td>LEFT</td><td>0</td></tr>
+<tr><td>RIGHT</td><td>5</td></tr>
+</tbody>
+</table>
 </li>
 <li>
 <p>Create temporary values:</p>
-<p><strong>[
-<br/>{dir: UP, value: 0, tempValue: 0},
-<br/>{dir: DOWN, value: 5, tempValue: 0},
-<br/>{dir: LEFT, value: 0, tempValue: 0},
-<br/>{dir: RIGHT, value: 5, tempValue: 0}
-<br/>]</strong></p>
+<table>
+<thead>
+<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+</thead>
+<tbody>
+<tr><td>UP</td><td>0</td><td>0</td></tr>
+<tr><td>DOWN</td><td>5</td><td>0</td></tr>
+<tr><td>LEFT</td><td>0</td><td>0</td></tr>
+<tr><td>RIGHT</td><td>5</td><td>0</td></tr>
+</tbody>
+</table>
 </li>
 <li>
 <p>Compare the current position's value (<strong>10</strong>) with the greatest from the list (<strong>5</strong>):</p>
@@ -278,12 +354,17 @@ The list is empty.
 </li>
 <li>
 <p>Add the quotient (<strong>1</strong>) to the neighbors' temporary values:</p>
-<p><strong>[
-<br/>{dir: UP, value: 0, tempValue: 1},
-<br/>{dir: DOWN, value: 5, tempValue: 1},
-<br/>{dir: LEFT, value: 0, tempValue: 1},
-<br/>{dir: RIGHT, value: 5, tempValue: 1}
-<br/>]</strong></p>
+<table>
+<thead>
+<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+</thead>
+<tbody>
+<tr><td>UP</td><td>0</td><td>1</td></tr>
+<tr><td>DOWN</td><td>5</td><td>1</td></tr>
+<tr><td>LEFT</td><td>0</td><td>1</td></tr>
+<tr><td>RIGHT</td><td>5</td><td>1</td></tr>
+</tbody>
+</table>
 </li>
 <li>
 <p>Add the quotient to the current position's value:</p>
@@ -294,10 +375,15 @@ The list is empty.
 <p><strong>DOWN +1,
 <br/>RIGHT +1</strong></p>
 <p>Remove them from the list:</p>
-<p><strong>[
-<br/>{dir: UP, value: 0, tempValue: 1},
-<br/>{dir: LEFT, value: 0, tempValue: 1}
-<br/>]</strong></p>
+<table>
+<thead>
+<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+</thead>
+<tbody>
+<tr><td>UP</td><td>0</td><td>1</td></tr>
+<tr><td>LEFT</td><td>0</td><td>1</td></tr>
+</tbody>
+</table>
 </li>
 <li>
 In this case, the list is not empty, so jump back to action 3.
@@ -318,10 +404,15 @@ In this case, the list is not empty, so jump back to action 3.
 </li>
 <li>
 <p>Add the quotient (<strong>2</strong>) to the neighbors' temporary values:</p>
-<p><strong>[
-<br/>{dir: UP, value: 0, tempValue: 3},
-<br/>{dir: LEFT, value: 0, tempValue: 3}
-<br/>]</strong></p>
+<table>
+<thead>
+<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+</thead>
+<tbody>
+<tr><td>UP</td><td>0</td><td>3</td></tr>
+<tr><td>LEFT</td><td>0</td><td>3</td></tr>
+</tbody>
+</table>
 </li>
 <li>
 <p>Add the quotient to the current position's value:</p>
@@ -332,7 +423,14 @@ In this case, the list is not empty, so jump back to action 3.
 <p><strong>UP +3,
 <br/>LEFT +3</strong></p>
 <p>Remove them from the list:</p>
-<p><strong>[ ]</strong></p>
+<table>
+<thead>
+<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+</thead>
+<tbody>
+<tr><td></td><td></td><td></td></tr>
+</tbody>
+</table>
 </li>
 <li>
 The list is empty.
