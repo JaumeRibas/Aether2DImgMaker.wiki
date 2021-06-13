@@ -44,7 +44,7 @@ This value is transferred between neighboring positions following a set of rules
 <br/>]</strong></p>
 </li>
 <li>
-<p>Create temp values:</p>
+<p>Create temporary values:</p>
 <p><strong>[
 <br/>{dir: UP, value: 0, tempValue: 0},
 <br/>{dir: DOWN, value: 0, tempValue: 0},
@@ -65,7 +65,7 @@ This value is transferred between neighboring positions following a set of rules
 <p><strong>0 + 101%5 = 1</strong></p>
 </li>
 <li>
-<p>Add the quotient (<strong>20</strong>) to the neighbors' temp values:</p>
+<p>Add the quotient (<strong>20</strong>) to the neighbors' temporary values:</p>
 <p><strong>[
 <br/>{dir: UP, value: 0, tempValue: 20},
 <br/>{dir: DOWN, value: 0, tempValue: 20},
@@ -78,7 +78,7 @@ This value is transferred between neighboring positions following a set of rules
 <p><strong>1 + 20 = 21</strong></p>
 </li>
 <li>
-<p>Transfer to the neighbors with value equal to the greatest in the list (<strong>0</strong>) their corresponding temp values:</p>
+<p>Transfer to the neighbors with value equal to the greatest in the list (<strong>0</strong>) their corresponding temporary values:</p>
 <p><strong>UP +20,
 <br/>DOWN +20,
 <br/>LEFT +20,
@@ -122,7 +122,7 @@ The list is empty.
 <br/>]</strong></p>
 </li>
 <li>
-<p>Create temp values:</p>
+<p>Create temporary values:</p>
 <p><strong>[
 <br/>{dir: UP, value: 0, tempValue: 0},
 <br/>{dir: LEFT, value: 0, tempValue: 0},
@@ -142,7 +142,7 @@ The list is empty.
 <p><strong>0 + 20%4 = 0</strong></p>
 </li>
 <li>
-<p>Add the quotient (<strong>5</strong>) to the neighbors' temp values:</p>
+<p>Add the quotient (<strong>5</strong>) to the neighbors' temporary values:</p>
 <p><strong>[
 <br/>{dir: UP, value: 0, tempValue: 5},
 <br/>{dir: LEFT, value: 0, tempValue: 5},
@@ -154,7 +154,7 @@ The list is empty.
 <p><strong>0 + 5 = 5</strong></p>
 </li>
 <li>
-<p>Transfer to the neighbors with value equal to the greatest in the list (<strong>0</strong>) their corresponding temp values:</p>
+<p>Transfer to the neighbors with value equal to the greatest in the list (<strong>0</strong>) their corresponding temporary values:</p>
 <p><strong>UP +5,
 <br/>LEFT +5,
 <br/>RIGHT +5</strong></p>
@@ -196,7 +196,7 @@ The list is empty.
 <p><strong>20 + 1%5 = 21</strong></p>
 </li>
 <li>
-<p>Add the quotient (<strong>0</strong>) to the neighbors' temp values:</p>
+<p>Add the quotient (<strong>0</strong>) to the neighbors' temporary values:</p>
 <p><strong>[
 <br/>{dir: UP, value: 20, tempValue: 0},
 <br/>{dir: DOWN, value: 20, tempValue: 0},
@@ -209,7 +209,7 @@ The list is empty.
 <p><strong>21 + 0 = 21</strong></p>
 </li>
 <li>
-<p>Transfer to the neighbors with value equal to the greatest in the list (<strong>0</strong>) their corresponding temp values:</p>
+<p>Transfer to the neighbors with value equal to the greatest in the list (<strong>0</strong>) their corresponding temporary values:</p>
 <p><strong>UP +0,
 <br/>DOWN +0,
 <br/>LEFT +0,
@@ -256,7 +256,7 @@ The list is empty.
 <br/>]</strong></p>
 </li>
 <li>
-<p>Create temp values:</p>
+<p>Create temporary values:</p>
 <p><strong>[
 <br/>{dir: UP, value: 0, tempValue: 0},
 <br/>{dir: DOWN, value: 5, tempValue: 0},
@@ -277,7 +277,7 @@ The list is empty.
 <p><strong>5 + 5%5 = 5</strong></p>
 </li>
 <li>
-<p>Add the quotient (<strong>1</strong>) to the neighbors' temp values:</p>
+<p>Add the quotient (<strong>1</strong>) to the neighbors' temporary values:</p>
 <p><strong>[
 <br/>{dir: UP, value: 0, tempValue: 1},
 <br/>{dir: DOWN, value: 5, tempValue: 1},
@@ -290,7 +290,7 @@ The list is empty.
 <p><strong>5 + 1 = 6</strong></p>
 </li>
 <li>
-<p>Transfer to the neighbors with value equal to the greatest in the list (<strong>5</strong>) their corresponding temp values:</p>
+<p>Transfer to the neighbors with value equal to the greatest in the list (<strong>5</strong>) their corresponding temporary values:</p>
 <p><strong>DOWN +1,
 <br/>RIGHT +1</strong></p>
 <p>Remove them from the list:</p>
@@ -317,7 +317,7 @@ In this case, the list is not empty, so jump back to action 3.
 <p><strong>0 + 6%3 = 0</strong></p>
 </li>
 <li>
-<p>Add the quotient (<strong>2</strong>) to the neighbors' temp values:</p>
+<p>Add the quotient (<strong>2</strong>) to the neighbors' temporary values:</p>
 <p><strong>[
 <br/>{dir: UP, value: 0, tempValue: 3},
 <br/>{dir: LEFT, value: 0, tempValue: 3}
@@ -328,7 +328,7 @@ In this case, the list is not empty, so jump back to action 3.
 <p><strong>0 + 2 = 2</strong></p>
 </li>
 <li>
-<p>Transfer to the neighbors with value equal to the greatest in the list (<strong>0</strong>) their corresponding temp values:</p>
+<p>Transfer to the neighbors with value equal to the greatest in the list (<strong>0</strong>) their corresponding temporary values:</p>
 <p><strong>UP +3,
 <br/>LEFT +3</strong></p>
 <p>Remove them from the list:</p>
