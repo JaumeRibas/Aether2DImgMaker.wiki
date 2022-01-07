@@ -38,7 +38,7 @@ This value is transferred between neighboring positions following a set of rules
 <p>Make a list of von Neumann neighbors with smaller value. In this example, all four neighbors have less value (<strong>0</strong>):</p>
 <table>
 <thead>
-<tr><th>Direction</th><th>Value</th></tr>
+<tr><th>Neighbor</th><th>Value</th></tr>
 </thead>
 <tbody>
 <tr><td>UP</td><td>0</td></tr>
@@ -52,7 +52,7 @@ This value is transferred between neighboring positions following a set of rules
 <p>Create temporary values:</p>
 <table>
 <thead>
-<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
 </thead>
 <tbody>
 <tr><td>UP</td><td>0</td><td>0</td></tr>
@@ -78,7 +78,7 @@ This value is transferred between neighboring positions following a set of rules
 <p>Add the quotient (<strong>20</strong>) to the neighbors' temporary values:</p>
 <table>
 <thead>
-<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
 </thead>
 <tbody>
 <tr><td>UP</td><td>0</td><td>20</td></tr>
@@ -101,7 +101,7 @@ This value is transferred between neighboring positions following a set of rules
 <p>Remove them from the list:</p>
 <table>
 <thead>
-<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
 </thead>
 <tbody>
 <tr><td></td><td></td><td></td></tr>
@@ -139,7 +139,7 @@ The list is empty.
 <p>In this case, there are only three neighbors in the list since one neighbor has a value greater than that of the current position (<strong>DOWN: 21</strong>)</p>
 <table>
 <thead>
-<tr><th>Direction</th><th>Value</th></tr>
+<tr><th>Neighbor</th><th>Value</th></tr>
 </thead>
 <tbody>
 <tr><td>UP</td><td>0</td></tr>
@@ -152,7 +152,7 @@ The list is empty.
 <p>Create temporary values:</p>
 <table>
 <thead>
-<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
 </thead>
 <tbody>
 <tr><td>UP</td><td>0</td><td>0</td></tr>
@@ -177,7 +177,7 @@ The list is empty.
 <p>Add the quotient (<strong>5</strong>) to the neighbors' temporary values:</p>
 <table>
 <thead>
-<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
 </thead>
 <tbody>
 <tr><td>UP</td><td>0</td><td>5</td></tr>
@@ -198,7 +198,7 @@ The list is empty.
 <p>Remove them from the list:</p>
 <table>
 <thead>
-<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
 </thead>
 <tbody>
 <tr><td></td><td></td><td></td></tr>
@@ -215,7 +215,7 @@ The list is empty.
 <li>
 <table>
 <thead>
-<tr><th>Direction</th><th>Value</th></tr>
+<tr><th>Neighbor</th><th>Value</th></tr>
 </thead>
 <tbody>
 <tr><td>UP</td><td>20</td></tr>
@@ -228,7 +228,7 @@ The list is empty.
 <li>
 <table>
 <thead>
-<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
 </thead>
 <tbody>
 <tr><td>UP</td><td>20</td><td>0</td></tr>
@@ -253,7 +253,7 @@ The list is empty.
 <p>Add the quotient (<strong>0</strong>) to the neighbors' temporary values:</p>
 <table>
 <thead>
-<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
 </thead>
 <tbody>
 <tr><td>UP</td><td>20</td><td>0</td></tr>
@@ -276,7 +276,7 @@ The list is empty.
 <p>Remove them from the list:</p>
 <table>
 <thead>
-<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
 </thead>
 <tbody>
 <tr><td></td><td></td><td></td></tr>
@@ -316,7 +316,7 @@ The list is empty.
 <p>In this case, all neighbors are smaller but with two different values</p>
 <table>
 <thead>
-<tr><th>Direction</th><th>Value</th></tr>
+<tr><th>Neighbor</th><th>Value</th></tr>
 </thead>
 <tbody>
 <tr><td>UP</td><td>0</td></tr>
@@ -330,7 +330,7 @@ The list is empty.
 <p>Create temporary values:</p>
 <table>
 <thead>
-<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
 </thead>
 <tbody>
 <tr><td>UP</td><td>0</td><td>0</td></tr>
@@ -356,7 +356,7 @@ The list is empty.
 <p>Add the quotient (<strong>1</strong>) to the neighbors' temporary values:</p>
 <table>
 <thead>
-<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
 </thead>
 <tbody>
 <tr><td>UP</td><td>0</td><td>1</td></tr>
@@ -377,7 +377,7 @@ The list is empty.
 <p>Remove them from the list:</p>
 <table>
 <thead>
-<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
 </thead>
 <tbody>
 <tr><td>UP</td><td>0</td><td>1</td></tr>
@@ -406,7 +406,7 @@ In this case, the list is not empty, so jump back to action 3.
 <p>Add the quotient (<strong>2</strong>) to the neighbors' temporary values:</p>
 <table>
 <thead>
-<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
 </thead>
 <tbody>
 <tr><td>UP</td><td>0</td><td>3</td></tr>
@@ -425,7 +425,7 @@ In this case, the list is not empty, so jump back to action 3.
 <p>Remove them from the list:</p>
 <table>
 <thead>
-<tr><th>Direction</th><th>Value</th><th>Temporary value</th></tr>
+<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
 </thead>
 <tbody>
 <tr><td></td><td></td><td></td></tr>
