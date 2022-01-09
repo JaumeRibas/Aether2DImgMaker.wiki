@@ -19,7 +19,7 @@ The algorithm effectively ends once all positions have a value too small to divi
 <tr><td>&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;</td></tr>
 </table>
 
-<p>Start off with a grid padded with 0 and a single position with value of 32.</p>
+<p>Start off with a grid padded with 0 and a single position with value 32.</p>
 <h3>step 1</h3>
 <table class='five'>
 <tr><td>&nbsp;&nbsp;</td><td>&nbsp;&nbsp;</td><td>&nbsp;&nbsp;</td><td>&nbsp;&nbsp;</td><td>&nbsp;&nbsp;</td></tr>
