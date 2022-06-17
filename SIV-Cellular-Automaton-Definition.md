@@ -19,7 +19,7 @@ The algorithm effectively ends once all cells have a value too small to divide.<
 <tr><td>&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;</td></tr>
 </table>
 
-<p>Start off with a grid padded with 0 and a single cell with value 32.</p>
+<p>Start off with an infinite grid padded with 0 and a single cell with value 32.</p>
 <h3>step 1</h3>
 <table class='five'>
 <tr><td>&nbsp;&nbsp;</td><td>&nbsp;&nbsp;</td><td>&nbsp;&nbsp;</td><td>&nbsp;&nbsp;</td><td>&nbsp;&nbsp;</td></tr>
