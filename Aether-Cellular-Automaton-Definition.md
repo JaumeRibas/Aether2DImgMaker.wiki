@@ -1,21 +1,21 @@
 <h1>Aether</h1>
-<p>Cellular automaton in which every position in the grid has an integer value. 
-This value is transferred between neighboring positions following a set of rules. The total value of the grid is always conserved.</p>
+<p>Cellular automaton in which every cell in the grid has an integer value. 
+This value is transferred between neighboring cells following a set of rules. The total value of the grid is always conserved.</p>
 
 <h2>Definition:</h2>
-<p>Each step, the following actions are performed for every position:</p>
+<p>Each step, the following actions are performed for every cell:</p>
 <ol>
-<li>Make a list of the von Neumann neighbors whose value is less than that of the current position. If no neighbors meet this condition, do nothing.</li>
+<li>Make a list of the von Neumann neighbors whose value is less than that of the current cell. If no neighbors meet this condition, do nothing.</li>
 <li>Create a temporary value for each neighbor in the list, initialized to zero.</li>
-<li>Compare the value of the current position with the greatest value from the neighbors in the list.</li>
-<li>Subtract this value difference from the current position's value, and divide it between all neighbors in the list and the current position. If there is any remainder from the division, add it back to the current position's value.</li>
+<li>Compare the value of the current cell with the greatest value from the neighbors in the list.</li>
+<li>Subtract this value difference from the current cell's value, and divide it between all neighbors in the list and the current cell. If there is any remainder from the division, add it back to the current cell's value.</li>
 <li>Add the quotient of this division to the temporary values of each neighbor in the list.</li>
-<li>Also add the quotient to the current position's value.</li>
+<li>Also add the quotient to the current cell's value.</li>
 <li>Transfer to the neighbors in the list, with value equal to the greatest value in the list, their corresponding temporary values. And remove them from the list.</li>
-<li>If the list is not empty, jump back to action 3. Note that the value of the current position may be smaller, while the values of the remaining neighbors in the list has not changed. Only their temporary values may be bigger.</li>
+<li>If the list is not empty, jump back to action 3. Note that the value of the current cell may be smaller, while the values of the remaining neighbors in the list has not changed. Only their temporary values may be bigger.</li>
 </ol>
-<p>The values of the positions at the next step result from adding to each position's remaining value the value transferred to them by their neighbors.</p>
-<p>Note that the value transferred to a neighbor depends on the values of the other neighbors. For this reason, it is not enough to know the value of a position and its von Neumann neighborhood at a given step, to know the value this position will have at the next step.</p>
+<p>The values of the cells at the next step result from adding to each cell's remaining value the value transferred to them by their neighbors.</p>
+<p>Note that the value transferred to a neighbor depends on the values of the other neighbors. For this reason, it is not enough to know the value of a cell and its von Neumann neighborhood at a given step, to know the value this cell will have at the next step.</p>
 
 <h2>2D Example:</h2>
 
@@ -31,8 +31,8 @@ This value is transferred between neighboring positions following a set of rules
 <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
 </tr>
 </table>
-<p>Start off with a grid padded with 0 and a value of 101 at one position.</p>
-<p>Perform the actions for the position with value 101:</p>
+<p>Start off with a grid padded with 0 and a value of 101 at one cell.</p>
+<p>Perform the actions for the cell with value 101:</p>
 <ol>
 <li>
 <p>Make a list of von Neumann neighbors with smaller value. In this example, all four neighbors have less value (<strong>0</strong>):</p>
@@ -63,15 +63,15 @@ This value is transferred between neighboring positions following a set of rules
 </table>
 </li>
 <li>
-<p>Compare the current position's value (<strong>101</strong>) with the greatest from the list (<strong>0</strong>):</p>
+<p>Compare the current cell's value (<strong>101</strong>) with the greatest from the list (<strong>0</strong>):</p>
 <p><strong>101 - 0 = 101</strong></p>
 </li>
 <li>
-<p>Subtract the difference from the current position's value:</p>
+<p>Subtract the difference from the current cell's value:</p>
 <p><strong>101 - 101 = 0</strong></p>
-<p>Divide it between the neighbors in the list (<strong>4</strong>) and the current position:</p>
+<p>Divide it between the neighbors in the list (<strong>4</strong>) and the current cell:</p>
 <p><strong>101/(4 + 1) = 20</strong></p>
-<p>Add the remainder (<strong>1</strong>) back to the current position:</p>
+<p>Add the remainder (<strong>1</strong>) back to the current cell:</p>
 <p><strong>0 + 101%5 = 1</strong></p>
 </li>
 <li>
@@ -89,7 +89,7 @@ This value is transferred between neighboring positions following a set of rules
 </table>
 </li>
 <li>
-<p>Add the quotient to the current position's value:</p>
+<p>Add the quotient to the current cell's value:</p>
 <p><strong>1 + 20 = 21</strong></p>
 </li>
 <li>
@@ -133,10 +133,10 @@ The list is empty.
 </tr>
 </table>
 <p>Perform the actions again:</p>
-<p>Top position with value 20:</p>
+<p>Top cell with value 20:</p>
 <ol>
 <li>
-<p>In this case, there are only three neighbors in the list since one neighbor has a value greater than that of the current position (<strong>DOWN: 21</strong>)</p>
+<p>In this case, there are only three neighbors in the list since one neighbor has a value greater than that of the current cell (<strong>DOWN: 21</strong>)</p>
 <table>
 <thead>
 <tr><th>Neighbor</th><th>Value</th></tr>
@@ -162,15 +162,15 @@ The list is empty.
 </table>
 </li>
 <li>
-<p>Compare the current position's value (<strong>20</strong>) with the greatest from the list (<strong>0</strong>):</p>
+<p>Compare the current cell's value (<strong>20</strong>) with the greatest from the list (<strong>0</strong>):</p>
 <p><strong>20 - 0 = 20</strong></p>
 </li>
 <li>
-<p>Subtract the difference from the current position's value:</p>
+<p>Subtract the difference from the current cell's value:</p>
 <p><strong>20 - 20 = 0</strong></p>
-<p>Divide it between the neighbors in the list (<strong>3</strong>) and the current position:</p>
+<p>Divide it between the neighbors in the list (<strong>3</strong>) and the current cell:</p>
 <p><strong>20/(3 + 1) = 5</strong></p>
-<p>Add the remainder (<strong>0</strong>) back to the current position:</p>
+<p>Add the remainder (<strong>0</strong>) back to the current cell:</p>
 <p><strong>0 + 20%4 = 0</strong></p>
 </li>
 <li>
@@ -187,7 +187,7 @@ The list is empty.
 </table>
 </li>
 <li>
-<p>Add the quotient to the current position's value:</p>
+<p>Add the quotient to the current cell's value:</p>
 <p><strong>0 + 5 = 5</strong></p>
 </li>
 <li>
@@ -209,8 +209,8 @@ The list is empty.
 The list is empty.
 </li>
 </ol>
-<p>For all other positions with value 20 the actions will be equivalent to those above, only changing the direction of the neighbors.</p>
-<p>Center position with value 21:</p>
+<p>For all other cells with value 20 the actions will be equivalent to those above, only changing the direction of the neighbors.</p>
+<p>Center cell with value 21:</p>
 <ol>
 <li>
 <table>
@@ -242,11 +242,11 @@ The list is empty.
 <p><strong>21 - 20 = 1</strong></p>
 </li>
 <li>
-<p>Subtract the difference from the current position's value:</p>
+<p>Subtract the difference from the current cell's value:</p>
 <p><strong>21 - 1 = 20</strong></p>
-<p>Divide it between the neighbors in the list (<strong>4</strong>) and the current position:</p>
+<p>Divide it between the neighbors in the list (<strong>4</strong>) and the current cell:</p>
 <p><strong>1/(4 + 1) = 0</strong></p>
-<p>Add the remainder (<strong>1</strong>) back to the current position:</p>
+<p>Add the remainder (<strong>1</strong>) back to the current cell:</p>
 <p><strong>20 + 1%5 = 21</strong></p>
 </li>
 <li>
@@ -264,7 +264,7 @@ The list is empty.
 </table>
 </li>
 <li>
-<p>Add the quotient to the current position's value:</p>
+<p>Add the quotient to the current cell's value:</p>
 <p><strong>21 + 0 = 21</strong></p>
 </li>
 <li>
@@ -308,7 +308,7 @@ The list is empty.
 <td>&nbsp;</td><td>&nbsp;</td><td>5</td><td>&nbsp;</td><td>&nbsp;</td>
 </tr>
 </table>
-<p>Note that the corner positions with value 10 received value 5 from two of their neighbors. These values are added up to get the resulting value.</p>
+<p>Note that the corner cells with value 10 received value 5 from two of their neighbors. These values are added up to get the resulting value.</p>
 <p>Perform the actions again:</p>
 <p>Top left corner with value 10:</p>
 <ol>
@@ -341,15 +341,15 @@ The list is empty.
 </table>
 </li>
 <li>
-<p>Compare the current position's value (<strong>10</strong>) with the greatest from the list (<strong>5</strong>):</p>
+<p>Compare the current cell's value (<strong>10</strong>) with the greatest from the list (<strong>5</strong>):</p>
 <p><strong>10 - 5 = 5</strong></p>
 </li>
 <li>
-<p>Subtract the difference from the current position's value:</p>
+<p>Subtract the difference from the current cell's value:</p>
 <p><strong>10 - 5 = 5</strong></p>
-<p>Divide it between the neighbors in the list (<strong>4</strong>) and the current position:</p>
+<p>Divide it between the neighbors in the list (<strong>4</strong>) and the current cell:</p>
 <p><strong>5/(4 + 1) = 1</strong></p>
-<p>Add the remainder (<strong>0</strong>) back to the current position:</p>
+<p>Add the remainder (<strong>0</strong>) back to the current cell:</p>
 <p><strong>5 + 5%5 = 5</strong></p>
 </li>
 <li>
@@ -367,7 +367,7 @@ The list is empty.
 </table>
 </li>
 <li>
-<p>Add the quotient to the current position's value:</p>
+<p>Add the quotient to the current cell's value:</p>
 <p><strong>5 + 1 = 6</strong></p>
 </li>
 <li>
@@ -391,15 +391,15 @@ In this case, the list is not empty, so jump back to action 3.
 </ol>
 <ol start='3'>
 <li>
-<p>Compare the current position's remaining value (<strong>6</strong>) with the greatest from the list (<strong>0</strong>):</p>
+<p>Compare the current cell's remaining value (<strong>6</strong>) with the greatest from the list (<strong>0</strong>):</p>
 <p><strong>6 - 0 = 6</strong></p>
 </li>
 <li>
-<p>Subtract the difference from the current position's value:</p>
+<p>Subtract the difference from the current cell's value:</p>
 <p><strong>6 - 6 = 0</strong></p>
-<p>Divide it between the remaining neighbors in the list (<strong>2</strong>) and the current position:</p>
+<p>Divide it between the remaining neighbors in the list (<strong>2</strong>) and the current cell:</p>
 <p><strong>6/(2 + 1) = 2</strong></p>
-<p>Add the remainder (<strong>0</strong>) back to the current position:</p>
+<p>Add the remainder (<strong>0</strong>) back to the current cell:</p>
 <p><strong>0 + 6%3 = 0</strong></p>
 </li>
 <li>
@@ -415,7 +415,7 @@ In this case, the list is not empty, so jump back to action 3.
 </table>
 </li>
 <li>
-<p>Add the quotient to the current position's value:</p>
+<p>Add the quotient to the current cell's value:</p>
 <p><strong>0 + 2 = 2</strong></p>
 </li>
 <li>
@@ -436,7 +436,7 @@ In this case, the list is not empty, so jump back to action 3.
 The list is empty.
 </li>
 </ol>
-<p>Perform the actions for all other positions to get the next step's configuration:</p>
+<p>Perform the actions for all other cells to get the next step's configuration:</p>
 
 <h3>step 3</h3>
 <table class='seven'>
