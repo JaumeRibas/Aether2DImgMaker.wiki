@@ -31,7 +31,7 @@ This value is transferred between neighboring cells following a set of rules. Th
 <td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
 </tr>
 </table>
-<p>Start off with a grid padded with 0 and a value of 101 at one cell.</p>
+<p>Start off with an infinite grid padded with 0 and a value of 101 at one cell.</p>
 <p>Perform the actions for the cell with value 101:</p>
 <ol>
 <li>
