@@ -3,10 +3,10 @@
 
 <h2>Definition:</h2>
 <p>
-Every step, the value of each position is divided between itself and its von Neumann neighbors.
-This division is an integer division, and its remainder is left at that given position.
+Every step, the value of each cell is divided between itself and its von Neumann neighbors.
+This division is an integer division, and its remainder is left at that given cell.
 The values that collide are added up.
-The algorithm effectively ends once all positions have a value too small to divide.</p>
+The algorithm effectively ends once all cells have a value too small to divide.</p>
 
 <h2>2D Example:</h2>
 
@@ -19,7 +19,7 @@ The algorithm effectively ends once all positions have a value too small to divi
 <tr><td>&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;</td></tr>
 </table>
 
-<p>Start off with a grid padded with 0 and a single position with value 32.</p>
+<p>Start off with a grid padded with 0 and a single cell with value 32.</p>
 <h3>step 1</h3>
 <table class='five'>
 <tr><td>&nbsp;&nbsp;</td><td>&nbsp;&nbsp;</td><td>&nbsp;&nbsp;</td><td>&nbsp;&nbsp;</td><td>&nbsp;&nbsp;</td></tr>
@@ -30,9 +30,9 @@ The algorithm effectively ends once all positions have a value too small to divi
 </table>
 
 <p>
-Divide the 32 between its position and its neighboring positions (up, down, left, right and center).<br/>
+Divide the 32 between its cell and its neighboring cells (up, down, left, right and center).<br/>
 &nbsp;32/5 = 6<br/>
-Place the result at each position, and add the remaining 2 to the center value.<br/>
+Place the result at each cell, and add the remaining 2 to the center value.<br/>
 &nbsp;6+2 = 8</p>
 <br/>
 
@@ -48,10 +48,10 @@ Place the result at each position, and add the remaining 2 to the center value.<
 </table>
 
 <p>
-Repeat the process for every position, adding up the values that collide.<br/>
-The new value at any given position results from adding up the quotient of the division<br/>
+Repeat the process for every cell, adding up the values that collide.<br/>
+The new value at any given cell results from adding up the quotient of the division<br/>
 of its four neighbors, the quotient of its own division and the remainder of its own division.<br/>
-For example, for the center position:<br/> 
+For example, for the center cell:<br/> 
 &nbsp;4*6/5 + 8/5 + 8%5 = 4 + 1 + 3 = 8<br/><br/>
 At this step all values, but the center 8, are less than 5.
 </p>
@@ -71,5 +71,5 @@ At this step all values, but the center 8, are less than 5.
 <p>
 Finally, divide the center 8. 
 Add the resulting 1 to its neighbors and leave the remaining 3 plus a 1 at the center.<br/>
-Since all positions now have a value less than 5, we consider this the last step.
+Since all cells now have a value less than 5, we consider this the last step.
 </p>
