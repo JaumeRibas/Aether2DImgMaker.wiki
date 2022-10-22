@@ -9,7 +9,7 @@ This value is transferred between neighboring cells following a set of rules. Th
 <li>Compare the value of the current cell with those of its von Neumann neighbors to see if there are any neighbors with smaller value. If there aren't any skip to the last action.</li>
 <li>From the values of these neighbors, pick the greatest of them and get the difference between the current cell's value and this value.</li>
 <li>Subtract this value difference from the current cell's value, and divide it evenly between the neighbors with smaller value and the current cell.</li>
-<li>Add the quotient of this division to the temporary values of these neighbors and to the current cell's value, and jumb back to action two. Note that the value of the current cell has decreased, while the values of its neighbors has not changed. Only their temporary values have increased.</li>
+<li>Add the quotient of this division to the temporary values of these neighbors and to the current cell's value, and jumb back to action two. Note that the value of the current cell has decreased, while the values of its neighbors has not changed. Only the temporary values of those with smaller value have increased.</li>
 <li>Transfer to the neighbors their corresponding temporary values.</li>
 </ol>
 <p>The values of the cells at the next step result from adding to each cell's remaining value the value transferred to them by their neighbors.</p>
