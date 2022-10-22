@@ -12,7 +12,7 @@ This value is transferred between neighboring cells following a set of rules. Th
 <li>Add the quotient of this division to the temporary values of each neighbor in the list.</li>
 <li>Also add the quotient to the current cell's value.</li>
 <li>Transfer to the neighbors in the list, with value equal to the greatest value in the list, their corresponding temporary values. And remove them from the list.</li>
-<li>If the list is not empty, jump back to action 3. Note that the value of the current cell may be smaller, while the values of the remaining neighbors in the list has not changed. Only their temporary values may be bigger.</li>
+<li>If the list is not empty, jump back to action 3. Note that the value of the current cell may be smaller, while the values of the remaining neighbors in the list has not changed. Only their temporary values may be greater.</li>
 </ol>
 <p>The values of the cells at the next step result from adding to each cell's remaining value the value transferred to them by their neighbors.</p>
 <p>Note that the value transferred to a neighbor depends on the values of the other neighbors. For this reason, it is not enough to know the value of a cell and its von Neumann neighborhood at a given step, to know the value this cell will have at the next step.</p>
