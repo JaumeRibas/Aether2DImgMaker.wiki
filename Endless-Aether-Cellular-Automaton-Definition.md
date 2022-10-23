@@ -8,7 +8,7 @@ This value is transferred between neighboring cells following a set of rules. Th
 <li>Create a temporary value for each von Neumann neighbor of the cell, initialized to zero.</li>
 <li>Compare the value of the current cell with those of its von Neumann neighbors to see if there are any neighbors with smaller value. If there aren't any, skip the following actions and terminate.</li>
 <li>From the values of these neighbors, pick the greatest of them and get the difference between the current cell's value and this value.</li>
-<li>Subtract this value difference from the current cell's value, and divide it evenly between the neighbors with smaller value and the current cell.</li>
+<li>Subtract this value difference from the current cell's value, and divide it between the number of neighbors with smaller value plus one.</li>
 <li>Add the quotient of this division to the temporary values of these neighbors and to the current cell's value.</li>
 <li>Transfer to the neighbors, with value equal to the one found in action three (the greatest from the values smaller than the current cell's), their corresponding temporary values and jumb back to action two.</li>
 </ol>
