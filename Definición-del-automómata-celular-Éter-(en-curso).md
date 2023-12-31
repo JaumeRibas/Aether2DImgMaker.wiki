@@ -11,15 +11,15 @@ Este valor se transfiere entre celdas vecinas siguiendo un conjunto de reglas. E
 	<li>Tomar la diferencia entre estos dos valores, restarla del valor de la celda actual y dividirla, con división entera, entre todas las celdas de la lista y la celda actual. El resto de la división se devuelve al valor de la celda actual.</li>
 	<li>Sumar el cociente de la división anterior a los valores temporales de cada celda de la lista.</li>
 	<li>También sumar este cociente al valor de la celda actual.</li>
-	<li>Transferir a la celda, o celdas, de la lista, cuyo valor sea el mayor de entre todas las de la lista, su valor temporal correspondiente. Y sacarlas de la lista.</li>
+	<li>Transferir a la celda, o celdas, de la lista, cuyo valor sea el mayor de entre todas las celdas de la lista, su valor temporal correspondiente. Y sacarlas de la lista.</li>
 	<li>Si la lista no ha quedado vacía, volver a la acción 3. Cabe destacar que el valor de la celda actual puede haberse reducido, mientras que el valor de las celdas que quedan en la lista no ha cambiado. Solo sus valores temporales pueden haber aumentado.</li>
 </ol>
-<p>Los valores de las celdas de la cuadrícula en el siguiente paso del modelo son el resultado de sumar, al valor restante de cada una, los valores que les han transferido sus celdas vecinas.</p>
-<p>Debido a que el valor que una celda transfiere a una de sus vecinas depende de los valores de sus otras vecinas, no basta con conocer el valor de una celda y su vecindad de von Neumann en un paso dado para calcular el valor que esta celda tendrá en el siguiente paso.</p>
+<p>Los valores de las celdas de la cuadrícula en el siguiente paso del modelo son el resultado de sumar al valor restante de cada una los valores que les han transferido sus celdas vecinas.</p>
+<p>Debido a que el valor que una celda transfiere a una de sus vecinas depende de los valores de sus otras vecinas, no basta con solo conocer el valor de una celda y su vecindad de von Neumann, en un paso dado, para calcular el valor que esta celda tendrá en el siguiente paso.</p>
 
-<h2>2D Example:</h2>
+<h2>Ejemplo en 2D:</h2>
 
-<h3>step 0</h3>
+<h3>Paso 0</h3>
 <table class='three'>
 	<tr>
 		<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -31,7 +31,7 @@ Este valor se transfiere entre celdas vecinas siguiendo un conjunto de reglas. E
 		<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
 	</tr>
 </table>
-<p>Start off with an infinite grid padded with 0 and a value of 101 at one cell.</p>
+<p>Empieza con una cuadrícula infinita dónde todas las celdas tienen valor cero excepto una celda que tiene valor 101.</p>
 <h4>Perform the actions for the cell with value 101:</h4>
 <ol>
 	<li>
