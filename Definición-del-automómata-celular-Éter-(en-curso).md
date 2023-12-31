@@ -10,12 +10,12 @@ Este valor se transfiere entre celdas vecinas siguiendo un conjunto de reglas. E
 	<li>Comparar el valor de la celda actual con el mayor valor de entre todas las celdas de la lista.</li>
 	<li>Tomar la diferencia entre estos dos valores, restarla del valor de la celda actual y dividirla, con división entera, entre todas las celdas de la lista y la celda actual. El resto de la división se devuelve al valor de la celda actual.</li>
 	<li>Sumar el cociente de la división anterior a los valores temporales de cada celda de la lista.</li>
-	<li>Also add the quotient to the current cell's value.</li>
-	<li>Transfer to the neighbors in the list, with value equal to the greatest value in the list, their corresponding temporary values. And remove them from the list.</li>
-	<li>If the list is not empty, jump back to action 3. Note that the value of the current cell may be smaller, while the values of the remaining neighbors in the list has not changed. Only their temporary values may be greater.</li>
+	<li>También sumar este cociente al valor de la celda actual.</li>
+	<li>Transferir a la celda, o celdas, de la lista, cuyo valor sea el mayor de entre todas las de la lista, su valor temporal correspondiente. Y sacarlas de la lista.</li>
+	<li>Si la lista no ha quedado vacía, volver a la acción 3. Cabe destacar que el valor de la celda actual puede haberse reducido, mientras que el valor de las celdas que quedan en la lista no ha cambiado. Solo sus valores temporales pueden haber aumentado.</li>
 </ol>
-<p>The values of the cells at the next step result from adding to each cell's remaining value the value transferred to them by their neighbors.</p>
-<p>Note that the value transferred to a neighbor depends on the values of the other neighbors. For this reason, it is not enough to know the value of a cell and its von Neumann neighborhood at a given step, to know the value this cell will have at the next step.</p>
+<p>Los valores de las celdas de la cuadrícula en el siguiente paso del modelo son el resultado de sumar, al valor restante de cada una, los valores que les han transferido sus celdas vecinas.</p>
+<p>Debido a que el valor que una celda transfiere a una de sus vecinas depende de los valores de sus otras vecinas, no basta con conocer el valor de una celda y su vecindad de von Neumann en un paso dado para calcular el valor que esta celda tendrá en el siguiente paso.</p>
 
 <h2>2D Example:</h2>
 
