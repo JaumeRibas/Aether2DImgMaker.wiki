@@ -5,11 +5,11 @@ Este valor se transfiere entre celdas vecinas siguiendo un conjunto de reglas. E
 <h2>Definición:</h2>
 <p>En cada paso, las sigüientes acciones se ejecutan para cada celda:</p>
 <ol>
-	<li>Haz una lista de las celdas vecinas, de la vecindad de von Neumann, cuyo valor sea menor que el de la celda actual. Si ninguna celda cumple esta condición, do not perform any other action.</li>
-	<li>Create a temporary value for each neighbor in the list, initialized to zero.</li>
-	<li>Compare the value of the current cell with the greatest value from the neighbors in the list.</li>
-	<li>Subtract this value difference from the current cell's value, and divide it between all neighbors in the list and the current cell. If there is a remainder from the division, add it back to the current cell's value.</li>
-	<li>Add the quotient of this division to the temporary values of each neighbor in the list.</li>
+	<li>Hacer una lista de las celdas vecinas, de la vecindad de von Neumann, cuyo valor sea menor al de la celda actual. Si ninguna celda cumple esta condición, no ejecutar ninguna otra acción.</li>
+	<li>Crear un valor temporal para cada celda de la lista anterior, inicializado a cero.</li>
+	<li>Comparar el valor de la celda actual con el mayor valor de entre todas las celdas de la lista.</li>
+	<li>Tomar la diferencia entre estos dos valores, restarla del valor de la celda actual y dividirla, con división entera, entre todas las celdas de la lista y la celda actual. El resto de la división se devuelve al valor de la celda actual.</li>
+	<li>Sumar el cociente de la división anterior a los valores temporales de cada celda de la lista.</li>
 	<li>Also add the quotient to the current cell's value.</li>
 	<li>Transfer to the neighbors in the list, with value equal to the greatest value in the list, their corresponding temporary values. And remove them from the list.</li>
 	<li>If the list is not empty, jump back to action 3. Note that the value of the current cell may be smaller, while the values of the remaining neighbors in the list has not changed. Only their temporary values may be greater.</li>
