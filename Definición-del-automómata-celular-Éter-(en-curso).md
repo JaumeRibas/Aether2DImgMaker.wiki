@@ -3,7 +3,7 @@
 Este valor se transfiere entre celdas vecinas siguiendo un conjunto de reglas. El valor total de la cuadrícula siempre se conserva.</p>
 
 <h2>Definición:</h2>
-<p>En cada paso, las sigüientes acciones se ejecutan para cada celda:</p>
+<p>En cada paso, las siguientes acciones se ejecutan para cada celda:</p>
 <ol>
 	<li>Hacer una lista de las celdas vecinas, de la vecindad de von Neumann, cuyo valor sea menor al de la celda actual. Si ninguna celda cumple esta condición, no ejecutar ninguna otra acción.</li>
 	<li>Crear un valor temporal para cada celda de la lista anterior, inicializado a cero.</li>
