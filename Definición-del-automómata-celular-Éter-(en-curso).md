@@ -35,7 +35,7 @@ Este valor se transfiere entre celdas vecinas siguiendo un conjunto de reglas. E
 <h4>Ejecutar las acciones para la celda con valor 101:</h4>
 <ol>
 	<li>
-		<p>Hacer una lista de las celdas vecinas, de la vecindad de von Neumann, cuyo valor sea menor. En este ejemplo, las cuatro vecinas tienen un valor menor (<strong>0</strong>):</p>
+		<p>Hacer una lista de las celdas vecinas, de la vecindad de von Neumann, cuyo valor sea menor al de la celda actual. En este ejemplo, las cuatro vecinas tienen un valor menor (<strong>0</strong>):</p>
 		<table>
 			<thead>
 				<tr><th>Vecina</th><th>Valor</th></tr>
