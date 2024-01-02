@@ -32,38 +32,38 @@ Este valor se transfiere entre celdas vecinas siguiendo un conjunto de reglas. E
 	</tr>
 </table>
 <p>Empieza con una cuadrícula infinita dónde todas las celdas tienen valor cero excepto una celda que tiene valor 101.</p>
-<h4>Perform the actions for the cell with value 101:</h4>
+<h4>Ejecutar las acciones para la celda con valor 101:</h4>
 <ol>
 	<li>
-		<p>Make a list of von Neumann neighbors with smaller value. In this example, all four neighbors have less value (<strong>0</strong>):</p>
+		<p>Hacer una lista de las celdas vecinas, de la vecindad de von Neumann, cuyo valor sea menor. En este ejemplo, las cuatro vecinas tienen un valor menor (<strong>0</strong>):</p>
 		<table>
 			<thead>
-				<tr><th>Neighbor</th><th>Value</th></tr>
+				<tr><th>Vecina</th><th>Valor</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>UP</td><td>0</td></tr>
-				<tr><td>DOWN</td><td>0</td></tr>
-				<tr><td>LEFT</td><td>0</td></tr>
-				<tr><td>RIGHT</td><td>0</td></tr>
+				<tr><td>ARRIBA</td><td>0</td></tr>
+				<tr><td>ABAJO</td><td>0</td></tr>
+				<tr><td>IZQUIERDA</td><td>0</td></tr>
+				<tr><td>DERECHA</td><td>0</td></tr>
 			</tbody>
 		</table>
 	</li>
 	<li>
-		<p>Create temporary values:</p>
+		<p>Crear valores temporales:</p>
 		<table>
 			<thead>
-				<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
+				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>UP</td><td>0</td><td>0</td></tr>
-				<tr><td>DOWN</td><td>0</td><td>0</td></tr>
-				<tr><td>LEFT</td><td>0</td><td>0</td></tr>
-				<tr><td>RIGHT</td><td>0</td><td>0</td></tr>
+				<tr><td>ARRIBA</td><td>0</td><td>0</td></tr>
+				<tr><td>ABAJO</td><td>0</td><td>0</td></tr>
+				<tr><td>IZQUIERDA</td><td>0</td><td>0</td></tr>
+				<tr><td>DERECHA</td><td>0</td><td>0</td></tr>
 			</tbody>
 		</table>
 	</li>
 	<li>
-		<p>Compare the current cell's value (<strong>101</strong>) with the greatest from the list (<strong>0</strong>):</p>
+		<p>Comparar el valor de la celda actual (<strong>101</strong>) con el mayor valor de entre todas las celdas de la lista (<strong>0</strong>):</p>
 		<p><strong>101 - 0 = 101</strong></p>
 	</li>
 	<li>
