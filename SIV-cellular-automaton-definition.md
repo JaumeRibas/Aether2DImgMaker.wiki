@@ -10,7 +10,7 @@ The algorithm effectively ends once all cells have a value too small to divide.<
 
 <h2>2D Example:</h2>
 
-<h3>step 0</h3>
+<h3>Step 0</h3>
 <table class='five'>
 <tr><td>&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;</td></tr>
 <tr><td>&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;</td></tr>
@@ -20,7 +20,7 @@ The algorithm effectively ends once all cells have a value too small to divide.<
 </table>
 
 <p>Start off with an infinite grid padded with 0 and a single cell with value 32.</p>
-<h3>step 1</h3>
+<h3>Step 1</h3>
 <table class='five'>
 <tr><td>&nbsp;&nbsp;</td><td>&nbsp;&nbsp;</td><td>&nbsp;&nbsp;</td><td>&nbsp;&nbsp;</td><td>&nbsp;&nbsp;</td></tr>
 <tr><td>&nbsp;&nbsp;</td><td>&nbsp;&nbsp;</td><td>6</td><td>&nbsp;&nbsp;</td><td>&nbsp;&nbsp;</td></tr>
@@ -34,11 +34,8 @@ Divide the 32 between its cell and its neighboring cells (up, down, left, right 
 &nbsp;32/5 = 6<br/>
 Place the result at each cell, and add the remaining 2 to the center value.<br/>
 &nbsp;6+2 = 8</p>
-<br/>
 
-
-<h3>step 2</h3> 
-<br/>
+<h3>Step 2</h3>
 <table class='five'>
 <tr><td>&nbsp;</td><td>&nbsp;</td><td>1</td><td>&nbsp;</td><td>&nbsp;</td></tr>
 <tr><td>&nbsp;</td><td>2</td><td>3</td><td>2</td><td>&nbsp;</td></tr>
@@ -55,11 +52,8 @@ For example, for the center cell:<br/>
 &nbsp;4*6/5 + 8/5 + 8%5 = 4 + 1 + 3 = 8<br/><br/>
 At this step all values, but the center 8, are less than 5.
 </p>
-<br/>
 
-
-<h3>step 3</h3>
-<br/>
+<h3>Step 3</h3>
 <table class='five'>
 <tr><td>&nbsp;</td><td>&nbsp;</td><td>1</td><td>&nbsp;</td><td>&nbsp;</td></tr>
 <tr><td>&nbsp;</td><td>2</td><td>4</td><td>2</td><td>&nbsp;</td></tr>
