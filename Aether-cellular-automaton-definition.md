@@ -19,7 +19,7 @@ This value is transferred between neighboring cells following a set of rules. Th
 
 <h2>2D Example:</h2>
 
-<h3>step 0</h3>
+<h3>Step 0</h3>
 <table class='three'>
 	<tr>
 		<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -114,7 +114,7 @@ The list is empty.
 </ol>
 <p>The resulting configuration is as follows:</p>
 
-<h3>step 1</h3>
+<h3>Step 1</h3>
 <table class='five'>
 	<tr>
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
@@ -293,7 +293,7 @@ The list is empty.
 <p>In this case, the actions have no effect.</p>
 <p>The resulting configuration is as follows:</p>
 
-<h3>step 2</h3>
+<h3>Step 2</h3>
 <table class='five'>
 	<tr>
 		<td>&nbsp;</td><td>&nbsp;</td><td>5</td><td>&nbsp;</td><td>&nbsp;</td>
@@ -441,7 +441,7 @@ The list is empty.
 </ol>
 <p>Perform the actions for all other cells to get the next step's configuration:</p>
 
-<h3>step 3</h3>
+<h3>Step 3</h3>
 <table class='seven'>
 	<tr>
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>1</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
@@ -467,7 +467,7 @@ The list is empty.
 </table>
 <p>Continue until the value is so spread out that the actions take no effect.</p>
 
-<h3>step 4</h3>
+<h3>Step 4</h3>
 <table class='nine'>
 	<tr>
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
@@ -498,7 +498,7 @@ The list is empty.
 	</tr>
 </table>
 
-<h3>step 5</h3>
+<h3>Step 5</h3>
 <table class='nine'>
 	<tr>
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
@@ -529,7 +529,7 @@ The list is empty.
 	</tr>
 </table>
 
-<h3>step 6</h3>
+<h3>Step 6</h3>
 <table class='nine'>
 	<tr>
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>1</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
@@ -561,7 +561,7 @@ The list is empty.
 </table>
 
 
-<h3>step 7</h3>
+<h3>Step 7</h3>
 <table class='nine'>
 	<tr>
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>1</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
