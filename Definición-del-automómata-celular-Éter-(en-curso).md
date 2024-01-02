@@ -31,7 +31,7 @@ Este valor se transfiere entre celdas vecinas siguiendo un conjunto de reglas. E
 		<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
 	</tr>
 </table>
-<p>Empieza con una cuadrícula infinita dónde todas las celdas tienen valor cero excepto una celda que tiene valor 101.</p>
+<p>Empieza con una cuadrícula infinita dónde todas las celdas tienen valor cero, excepto una celda que tiene valor 101.</p>
 <h4>Ejecutar las acciones para la celda con valor 101:</h4>
 <ol>
 	<li>
@@ -67,41 +67,41 @@ Este valor se transfiere entre celdas vecinas siguiendo un conjunto de reglas. E
 		<p><strong>101 - 0 = 101</strong></p>
 	</li>
 	<li>
-		<p>Subtract the difference from the current cell's value:</p>
+		<p>Tomar la diferencia entre estos dos valores y restarla del valor de la celda actual:</p>
 		<p><strong>101 - 101 = 0</strong></p>
-		<p>Divide it between the neighbors in the list (<strong>4</strong>) and the current cell:</p>
+		<p>Dividirla, con división entera, entre todas las celdas de la lista (<strong>4</strong>) y la celda actual:</p>
 		<p><strong>101/(4 + 1) = 20</strong></p>
-		<p>Add the remainder (<strong>1</strong>) back to the current cell:</p>
+		<p>El resto de la división (<strong>1</strong>) se devuelve al valor de la celda actual:</p>
 		<p><strong>0 + 101%5 = 1</strong></p>
 	</li>
 	<li>
-		<p>Add the quotient (<strong>20</strong>) to the neighbors' temporary values:</p>
+		<p>Sumar el cociente de la división anterior (<strong>20</strong>) a los valores temporales de cada celda de la lista:</p>
 		<table>
 			<thead>
-				<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
+				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>UP</td><td>0</td><td>20</td></tr>
-				<tr><td>DOWN</td><td>0</td><td>20</td></tr>
-				<tr><td>LEFT</td><td>0</td><td>20</td></tr>
-				<tr><td>RIGHT</td><td>0</td><td>20</td></tr>
+				<tr><td>ARRIBA</td><td>0</td><td>20</td></tr>
+				<tr><td>ABAJO</td><td>0</td><td>20</td></tr>
+				<tr><td>IZQUIERDA</td><td>0</td><td>20</td></tr>
+				<tr><td>DERECHA</td><td>0</td><td>20</td></tr>
 			</tbody>
 		</table>
 	</li>
 	<li>
-		<p>Add the quotient to the current cell's value:</p>
+		<p>También sumar este cociente al valor de la celda actual:</p>
 		<p><strong>1 + 20 = 21</strong></p>
 	</li>
 	<li>
-		<p>Transfer to the neighbors with value equal to the greatest in the list (<strong>0</strong>) their corresponding temporary values:</p>
-		<p><strong>UP +20,
-				<br/>DOWN +20,
-				<br/>LEFT +20,
-				<br/>RIGHT +20</strong></p>
-		<p>Remove them from the list:</p>
+		<p>Transferir a la celda, o celdas, de la lista, cuyo valor sea el mayor de entre todas las celdas de la lista (<strong>0</strong>), su valor temporal correspondiente:</p>
+		<p><strong>ARRIBA +20,
+				<br/>ABAJO +20,
+				<br/>IZQUIERDA +20,
+				<br/>DERECHA +20</strong></p>
+		<p>Y sacarlas de la lista:</p>
 		<table>
 			<thead>
-				<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
+				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
 				<tr><td></td><td></td><td></td></tr>
@@ -109,12 +109,12 @@ Este valor se transfiere entre celdas vecinas siguiendo un conjunto de reglas. E
 		</table>
 	</li>
 	<li>
-The list is empty.
+La lista está vacía.
 	</li>
 </ol>
-<p>The resulting configuration is as follows:</p>
+<p>La configuración resultante es la siguiente:</p>
 
-<h3>step 1</h3>
+<h3>Paso 1</h3>
 <table class='five'>
 	<tr>
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
