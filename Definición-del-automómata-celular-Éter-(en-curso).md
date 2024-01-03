@@ -132,73 +132,73 @@ La lista está vacía.
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
 	</tr>
 </table>
-<p>Perform the actions again:</p>
-<h4>Top cell with value 20:</h4>
+<p>Ejecutar las acciones de nuevo:</p>
+<h4>Celda superior con valor 20:</h4>
 <ol>
 	<li>
-		<p>In this case, there are only three neighbors in the list since one neighbor has a value greater than that of the current cell (<strong>DOWN: 21</strong>)</p>
+		<p>En este caso, solo añadimos tres celdas vecinas a la lista, ya que la otra vecina tiene un valor mayor que el de la celda actual (<strong>ABAJO: 21</strong>)</p>
 		<table>
 			<thead>
-				<tr><th>Neighbor</th><th>Value</th></tr>
+				<tr><th>Vecina</th><th>Valor</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>UP</td><td>0</td></tr>
-				<tr><td>LEFT</td><td>0</td></tr>
-				<tr><td>RIGHT</td><td>0</td></tr>
+				<tr><td>ARRIBA</td><td>0</td></tr>
+				<tr><td>IZQUIERDA</td><td>0</td></tr>
+				<tr><td>DERECHA</td><td>0</td></tr>
 			</tbody>
 		</table>
 	</li>
 	<li>
-		<p>Create temporary values:</p>
+		<p>Crear valores temporales:</p>
 		<table>
 			<thead>
-				<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
+				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>UP</td><td>0</td><td>0</td></tr>
-				<tr><td>LEFT</td><td>0</td><td>0</td></tr>
+				<tr><td>ARRIBA</td><td>0</td><td>0</td></tr>
+				<tr><td>IZQUIERDA</td><td>0</td><td>0</td></tr>
 				<tr><td>RIGHT</td><td>0</td><td>0</td></tr>
 			</tbody>
 		</table>
 	</li>
 	<li>
-		<p>Compare the current cell's value (<strong>20</strong>) with the greatest from the list (<strong>0</strong>):</p>
+		<p>Comparar el valor de la celda actual (<strong>20</strong>) con el mayor valor de entre todas las celdas de la lista (<strong>0</strong>):</p>
 		<p><strong>20 - 0 = 20</strong></p>
 	</li>
 	<li>
-		<p>Subtract the difference from the current cell's value:</p>
+		<p>Tomar la diferencia entre estos dos valores y restarla del valor de la celda actual:</p>
 		<p><strong>20 - 20 = 0</strong></p>
-		<p>Divide it between the neighbors in the list (<strong>3</strong>) and the current cell:</p>
+		<p>Dividirla, con división entera, entre todas las celdas de la lista (<strong>3</strong>) y la celda actual:</p>
 		<p><strong>20/(3 + 1) = 5</strong></p>
-		<p>Add the remainder (<strong>0</strong>) back to the current cell:</p>
+		<p>El resto de la división (<strong>0</strong>) se devuelve al valor de la celda actual:</p>
 		<p><strong>0 + 20%4 = 0</strong></p>
 	</li>
 	<li>
-		<p>Add the quotient (<strong>5</strong>) to the neighbors' temporary values:</p>
+		<p>Sumar el cociente de la división anterior (<strong>5</strong>) a los valores temporales de cada celda de la lista:</p>
 		<table>
 			<thead>
-				<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
+				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>UP</td><td>0</td><td>5</td></tr>
-				<tr><td>LEFT</td><td>0</td><td>5</td></tr>
-				<tr><td>RIGHT</td><td>0</td><td>5</td></tr>
+				<tr><td>ARRIBA</td><td>0</td><td>5</td></tr>
+				<tr><td>IZQUIERDA</td><td>0</td><td>5</td></tr>
+				<tr><td>DERECHA</td><td>0</td><td>5</td></tr>
 			</tbody>
 		</table>
 	</li>
 	<li>
-		<p>Add the quotient to the current cell's value:</p>
+		<p>También sumar este cociente al valor de la celda actual:</p>
 		<p><strong>0 + 5 = 5</strong></p>
 	</li>
 	<li>
-		<p>Transfer to the neighbors with value equal to the greatest in the list (<strong>0</strong>) their corresponding temporary values:</p>
-		<p><strong>UP +5,
-				<br/>LEFT +5,
-				<br/>RIGHT +5</strong></p>
-		<p>Remove them from the list:</p>
+		<p>Transferir a la celda, o celdas, de la lista, cuyo valor sea el mayor de entre todas las celdas de la lista (<strong>0</strong>), su valor temporal correspondiente:</p>
+		<p><strong>ARRIBA +5,
+				<br/>IZQUIERDA +5,
+				<br/>DERECHA +5</strong></p>
+		<p>Y sacarlas de la lista:</p>
 		<table>
 			<thead>
-				<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
+				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
 				<tr><td></td><td></td><td></td></tr>
@@ -206,14 +206,14 @@ La lista está vacía.
 		</table>
 	</li>
 	<li>
-The list is empty.
+La lista está vacía.
 	</li>
 </ol>
-<p>For all other cells with value 20 the actions will be equivalent to those above, only changing the direction of the neighbors.</p>
-<h4>Center cell with value 21:</h4>
+<p>Para todas las demás celdas con valor 20, las acciones serán equivalentes a las anteriores, solo cambiando las direcciones de las vecinas.</p>
+<h4>Celda central con valor 21:</h4>
 <ol>
 	<li>
-		<p>Make list of von Neumann neighbors with smaller value:</p>
+		<p>Hacer una lista de las celdas vecinas, de la vecindad de von Neumann, cuyo valor sea menor al de la celda actual:</p>
 		<table>
 			<thead>
 				<tr><th>Neighbor</th><th>Value</th></tr>
