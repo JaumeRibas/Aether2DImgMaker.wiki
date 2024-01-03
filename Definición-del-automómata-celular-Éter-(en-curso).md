@@ -227,7 +227,7 @@ La lista está vacía.
 		</table>
 	</li>
 	<li>
-		<p>Create temporary values:</p>
+		<p>Crear valores temporales:</p>
 		<table>
 			<thead>
 				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
@@ -241,7 +241,7 @@ La lista está vacía.
 		</table>
 	</li>
 	<li>
-		<p>Compare the current cell's value (<strong>21</strong>) with the greatest from the list (<strong>20</strong>):</p>
+		<p>Comparar el valor de la celda actual (<strong>21</strong>) con el mayor valor de entre todas las celdas de la lista (<strong>20</strong>):</p>
 		<p><strong>21 - 20 = 1</strong></p>
 	</li>
 	<li>
