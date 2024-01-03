@@ -157,7 +157,7 @@ La lista está vacía.
 			<tbody>
 				<tr><td>ARRIBA</td><td>0</td><td>0</td></tr>
 				<tr><td>IZQUIERDA</td><td>0</td><td>0</td></tr>
-				<tr><td>RIGHT</td><td>0</td><td>0</td></tr>
+				<tr><td>DERECHA</td><td>0</td><td>0</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -216,13 +216,13 @@ La lista está vacía.
 		<p>Hacer una lista de las celdas vecinas, de la vecindad de von Neumann, cuyo valor sea menor al de la celda actual:</p>
 		<table>
 			<thead>
-				<tr><th>Neighbor</th><th>Value</th></tr>
+				<tr><th>Vecina</th><th>Valor</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>UP</td><td>20</td></tr>
-				<tr><td>DOWN</td><td>20</td></tr>
-				<tr><td>LEFT</td><td>20</td></tr>
-				<tr><td>RIGHT</td><td>20</td></tr>
+				<tr><td>ARRIBA</td><td>20</td></tr>
+				<tr><td>ABAJO</td><td>20</td></tr>
+				<tr><td>IZQUIERDA</td><td>20</td></tr>
+				<tr><td>DERECHA</td><td>20</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -230,13 +230,13 @@ La lista está vacía.
 		<p>Create temporary values:</p>
 		<table>
 			<thead>
-				<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
+				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>UP</td><td>20</td><td>0</td></tr>
-				<tr><td>DOWN</td><td>20</td><td>0</td></tr>
-				<tr><td>LEFT</td><td>20</td><td>0</td></tr>
-				<tr><td>RIGHT</td><td>20</td><td>0</td></tr>
+				<tr><td>ARRIBA</td><td>20</td><td>0</td></tr>
+				<tr><td>ABAJO</td><td>20</td><td>0</td></tr>
+				<tr><td>IZQUIERDA</td><td>20</td><td>0</td></tr>
+				<tr><td>DERECHA</td><td>20</td><td>0</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -256,13 +256,13 @@ La lista está vacía.
 		<p>Add the quotient (<strong>0</strong>) to the neighbors' temporary values:</p>
 		<table>
 			<thead>
-				<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
+				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>UP</td><td>20</td><td>0</td></tr>
-				<tr><td>DOWN</td><td>20</td><td>0</td></tr>
-				<tr><td>LEFT</td><td>20</td><td>0</td></tr>
-				<tr><td>RIGHT</td><td>20</td><td>0</td></tr>
+				<tr><td>ARRIBA</td><td>20</td><td>0</td></tr>
+				<tr><td>ABAJO</td><td>20</td><td>0</td></tr>
+				<tr><td>IZQUIERDA</td><td>20</td><td>0</td></tr>
+				<tr><td>DERECHA</td><td>20</td><td>0</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -272,28 +272,27 @@ La lista está vacía.
 	</li>
 	<li>
 		<p>Transfer to the neighbors with value equal to the greatest in the list (<strong>0</strong>) their corresponding temporary values:</p>
-		<p><strong>UP +0,
-				<br/>DOWN +0,
-				<br/>LEFT +0,
-				<br/>RIGHT +0</strong></p>
+		<p><strong>ARRIBA +0,
+				<br/>ABAJO +0,
+				<br/>IZQUIERDA +0,
+				<br/>DERECHA +0</strong></p>
 		<p>Remove them from the list:</p>
 		<table>
 			<thead>
-				<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
+				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
 				<tr><td></td><td></td><td></td></tr>
 			</tbody>
 		</table>
 	</li>
-	<li>
-The list is empty.
+	<li>La lista está vacía.
 	</li>
 </ol>
 <p>In this case, the actions have no effect.</p>
 <p>The resulting configuration is as follows:</p>
 
-<h3>step 2</h3>
+<h3>Paso 2</h3>
 <table class='five'>
 	<tr>
 		<td>&nbsp;</td><td>&nbsp;</td><td>5</td><td>&nbsp;</td><td>&nbsp;</td>
@@ -319,13 +318,13 @@ The list is empty.
 		<p>In this case, all neighbors are smaller but with two different values</p>
 		<table>
 			<thead>
-				<tr><th>Neighbor</th><th>Value</th></tr>
+				<tr><th>Vecina</th><th>Valor</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>UP</td><td>0</td></tr>
-				<tr><td>DOWN</td><td>5</td></tr>
-				<tr><td>LEFT</td><td>0</td></tr>
-				<tr><td>RIGHT</td><td>5</td></tr>
+				<tr><td>ARRIBA</td><td>0</td></tr>
+				<tr><td>ABAJO</td><td>5</td></tr>
+				<tr><td>IZQUIERDA</td><td>0</td></tr>
+				<tr><td>DERECHA</td><td>5</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -333,13 +332,13 @@ The list is empty.
 		<p>Create temporary values:</p>
 		<table>
 			<thead>
-				<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
+				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>UP</td><td>0</td><td>0</td></tr>
-				<tr><td>DOWN</td><td>5</td><td>0</td></tr>
-				<tr><td>LEFT</td><td>0</td><td>0</td></tr>
-				<tr><td>RIGHT</td><td>5</td><td>0</td></tr>
+				<tr><td>ARRIBA</td><td>0</td><td>0</td></tr>
+				<tr><td>ABAJO</td><td>5</td><td>0</td></tr>
+				<tr><td>IZQUIERDA</td><td>0</td><td>0</td></tr>
+				<tr><td>DERECHA</td><td>5</td><td>0</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -359,13 +358,13 @@ The list is empty.
 		<p>Add the quotient (<strong>1</strong>) to the neighbors' temporary values:</p>
 		<table>
 			<thead>
-				<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
+				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>UP</td><td>0</td><td>1</td></tr>
-				<tr><td>DOWN</td><td>5</td><td>1</td></tr>
-				<tr><td>LEFT</td><td>0</td><td>1</td></tr>
-				<tr><td>RIGHT</td><td>5</td><td>1</td></tr>
+				<tr><td>ARRIBA</td><td>0</td><td>1</td></tr>
+				<tr><td>ABAJO</td><td>5</td><td>1</td></tr>
+				<tr><td>IZQUIERDA</td><td>0</td><td>1</td></tr>
+				<tr><td>DERECHA</td><td>5</td><td>1</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -375,16 +374,16 @@ The list is empty.
 	</li>
 	<li>
 		<p>Transfer to the neighbors with value equal to the greatest in the list (<strong>5</strong>) their corresponding temporary values:</p>
-		<p><strong>DOWN +1,
-				<br/>RIGHT +1</strong></p>
+		<p><strong>ABAJO +1,
+				<br/>DERECHA +1</strong></p>
 		<p>Remove them from the list:</p>
 		<table>
 			<thead>
-				<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
+				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>UP</td><td>0</td><td>1</td></tr>
-				<tr><td>LEFT</td><td>0</td><td>1</td></tr>
+				<tr><td>ARRIBA</td><td>0</td><td>1</td></tr>
+				<tr><td>IZQUIERDA</td><td>0</td><td>1</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -409,11 +408,11 @@ In this case, the list is not empty, so jump back to action 3.
 		<p>Add the quotient (<strong>2</strong>) to the neighbors' temporary values:</p>
 		<table>
 			<thead>
-				<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
+				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>UP</td><td>0</td><td>3</td></tr>
-				<tr><td>LEFT</td><td>0</td><td>3</td></tr>
+				<tr><td>ARRIBA</td><td>0</td><td>3</td></tr>
+				<tr><td>IZQUIERDA</td><td>0</td><td>3</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -423,25 +422,24 @@ In this case, the list is not empty, so jump back to action 3.
 	</li>
 	<li>
 		<p>Transfer to the neighbors with value equal to the greatest in the list (<strong>0</strong>) their corresponding temporary values:</p>
-		<p><strong>UP +3,
-				<br/>LEFT +3</strong></p>
+		<p><strong>ARRIBA +3,
+				<br/>IZQUIERDA +3</strong></p>
 		<p>Remove them from the list:</p>
 		<table>
 			<thead>
-				<tr><th>Neighbor</th><th>Value</th><th>Temporary value</th></tr>
+				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
 				<tr><td></td><td></td><td></td></tr>
 			</tbody>
 		</table>
 	</li>
-	<li>
-The list is empty.
+	<li>La lista está vacía.
 	</li>
 </ol>
-<p>Perform the actions for all other cells to get the next step's configuration:</p>
+<p>Ejecutar las acciones para el resto de celdas para obtener la configuración del siguiente paso:</p>
 
-<h3>step 3</h3>
+<h3>Paso 3</h3>
 <table class='seven'>
 	<tr>
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>1</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
@@ -465,9 +463,9 @@ The list is empty.
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>1</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
 	</tr>
 </table>
-<p>Continue until the value is so spread out that the actions take no effect.</p>
+<p>Continuar hasta que el valor esté tan repartido que las acciones no surtan ningún efecto.</p>
 
-<h3>step 4</h3>
+<h3>Paso 4</h3>
 <table class='nine'>
 	<tr>
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
@@ -498,7 +496,7 @@ The list is empty.
 	</tr>
 </table>
 
-<h3>step 5</h3>
+<h3>Paso 5</h3>
 <table class='nine'>
 	<tr>
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
@@ -529,7 +527,7 @@ The list is empty.
 	</tr>
 </table>
 
-<h3>step 6</h3>
+<h3>Paso 6</h3>
 <table class='nine'>
 	<tr>
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>1</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
@@ -561,7 +559,7 @@ The list is empty.
 </table>
 
 
-<h3>step 7</h3>
+<h3>Paso 7</h3>
 <table class='nine'>
 	<tr>
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>1</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
