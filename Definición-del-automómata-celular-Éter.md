@@ -31,7 +31,7 @@ Este valor se transfiere entre celdas vecinas siguiendo un conjunto de reglas. E
 		<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
 	</tr>
 </table>
-<p>Empieza con una cuadrícula infinita dónde todas las celdas tienen valor cero, excepto una celda que tiene valor 101.</p>
+<p>Empieza con una cuadrícula infinita dónde todas las celdas tienen valor 0, excepto una celda que tiene valor 101.</p>
 <h4>Ejecutar las acciones para la celda con valor 101:</h4>
 <ol>
 	<li>
