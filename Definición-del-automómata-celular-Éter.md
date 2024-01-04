@@ -388,7 +388,7 @@ La lista está vacía.
 		</table>
 	</li>
 	<li>
-En este caso, la lista no ha quedado vacía, así que se vuelve a 3.
+En este caso, la lista no ha quedado vacía, así que se vuelve a la acción 3.
 	</li>
 </ol>
 <ol start='3'>
