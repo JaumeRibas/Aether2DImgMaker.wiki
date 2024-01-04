@@ -136,7 +136,7 @@ The list is empty.
 <h4>Top cell with value 20:</h4>
 <ol>
 	<li>
-		<p>In this case, there are only three neighbors in the list since one neighbor has a value greater than that of the current cell (<strong>DOWN: 21</strong>)</p>
+		<p>In this case, there are only three neighbors in the list since one neighbor has a value greater than that of the current cell (<strong>DOWN: 21</strong>):</p>
 		<table>
 			<thead>
 				<tr><th>Neighbor</th><th>Value</th></tr>
@@ -316,7 +316,7 @@ The list is empty.
 <h4>Top left corner with value 10:</h4>
 <ol>
 	<li>
-		<p>In this case, all neighbors are smaller but with two different values</p>
+		<p>In this case, all neighbors are smaller but with two different values:</p>
 		<table>
 			<thead>
 				<tr><th>Neighbor</th><th>Value</th></tr>
