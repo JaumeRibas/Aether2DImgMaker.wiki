@@ -589,4 +589,4 @@ En este caso, la lista no ha quedado vacía, así que se vuelve a la acción 3.
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>1</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
 	</tr>
 </table>
-<p>END</p>
+<p>FIN</p>
