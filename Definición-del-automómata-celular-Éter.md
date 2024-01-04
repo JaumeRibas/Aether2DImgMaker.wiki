@@ -136,7 +136,7 @@ La lista está vacía.
 <h4>Celda superior con valor 20:</h4>
 <ol>
 	<li>
-		<p>En este caso, solo añadimos tres celdas vecinas a la lista, ya que la otra vecina tiene un valor mayor que el de la celda actual (<strong>ABAJO: 21</strong>)</p>
+		<p>En este caso, solo añadimos tres celdas vecinas a la lista, ya que la otra vecina tiene un valor mayor que el de la celda actual (<strong>ABAJO: 21</strong>):</p>
 		<table>
 			<thead>
 				<tr><th>Vecina</th><th>Valor</th></tr>
