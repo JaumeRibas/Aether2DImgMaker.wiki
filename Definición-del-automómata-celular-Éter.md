@@ -14,7 +14,7 @@ Este valor se transfiere entre celdas vecinas siguiendo un conjunto de reglas. E
 	<li>Transferir a la celda, o celdas, de la lista, cuyo valor sea el mayor de entre todas las celdas de la lista, su valor temporal correspondiente. Y sacarlas de la lista.</li>
 	<li>Si la lista no ha quedado vacía, volver a la acción 3. Cabe destacar que el valor de la celda actual puede haberse reducido, mientras que el valor de las celdas que quedan en la lista no ha cambiado. Solo sus valores temporales pueden haber aumentado.</li>
 </ol>
-<p>Los valores de las celdas de la cuadrícula en el siguiente paso del modelo son el resultado de sumar al valor restante de cada una los valores que les han transferido sus celdas vecinas.</p>
+<p>Los valores de las celdas de la cuadrícula en el siguiente paso del modelo son el resultado de sumar, al valor restante de cada una, los valores que les han transferido sus celdas vecinas.</p>
 <p>Debido a que el valor que una celda transfiere a una de sus vecinas depende de los valores de sus otras vecinas, no basta con solo conocer el valor de una celda y su vecindad de von Neumann, en un paso dado, para calcular el valor que esta celda tendrá en el siguiente paso.</p>
 
 <h2>Ejemplo en 2D:</h2>
