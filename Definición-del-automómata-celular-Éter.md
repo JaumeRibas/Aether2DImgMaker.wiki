@@ -310,7 +310,7 @@ La lista está vacía.
 		<td>&nbsp;</td><td>&nbsp;</td><td>5</td><td>&nbsp;</td><td>&nbsp;</td>
 	</tr>
 </table>
-<p>Cabe destacar que las celdas de las esquinas, con valor 10, han recibido un valor de 5 de dos de sus vecinas. Estos valores se suman para obtener el valor resultante.</p>
+<p>Cabe destacar que las celdas de las esquinas, con valor 10, han recibido 5 de dos de sus vecinas. Estos valores se suman para obtener el valor resultante.</p>
 <p>Ejecutar las acciones de nuevo:</p>
 <h4>Celda de la esquina superior izquierda con valor 10:</h4>
 <ol>
@@ -329,7 +329,7 @@ La lista está vacía.
 		</table>
 	</li>
 	<li>
-		<p>Create temporary values:</p>
+		<p>Crear valores temporales:</p>
 		<table>
 			<thead>
 				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
@@ -343,19 +343,19 @@ La lista está vacía.
 		</table>
 	</li>
 	<li>
-		<p>Compare the current cell's value (<strong>10</strong>) with the greatest from the list (<strong>5</strong>):</p>
+		<p>Comparar el valor de la celda actual (<strong>10</strong>) con el mayor valor de entre todas las celdas de la lista (<strong>5</strong>):</p>
 		<p><strong>10 - 5 = 5</strong></p>
 	</li>
 	<li>
-		<p>Subtract the difference from the current cell's value:</p>
+		<p>Tomar la diferencia entre estos dos valores y restarla del valor de la celda actual:</p>
 		<p><strong>10 - 5 = 5</strong></p>
-		<p>Divide it between the neighbors in the list (<strong>4</strong>) and the current cell:</p>
+		<p>Dividirla, con división entera, entre todas las celdas de la lista (<strong>4</strong>) y la celda actual:</p>
 		<p><strong>5/(4 + 1) = 1</strong></p>
-		<p>Add the remainder (<strong>0</strong>) back to the current cell:</p>
+		<p>El resto de la división (<strong>0</strong>) se devuelve al valor de la celda actual:</p>
 		<p><strong>5 + 5%5 = 5</strong></p>
 	</li>
 	<li>
-		<p>Add the quotient (<strong>1</strong>) to the neighbors' temporary values:</p>
+		<p>Sumar el cociente de la división anterior (<strong>1</strong>) a los valores temporales de cada celda de la lista:</p>
 		<table>
 			<thead>
 				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
@@ -369,14 +369,14 @@ La lista está vacía.
 		</table>
 	</li>
 	<li>
-		<p>Add the quotient to the current cell's value:</p>
+		<p>También sumar este cociente al valor de la celda actual:</p>
 		<p><strong>5 + 1 = 6</strong></p>
 	</li>
 	<li>
-		<p>Transfer to the neighbors with value equal to the greatest in the list (<strong>5</strong>) their corresponding temporary values:</p>
+		<p>Transferir a la celda, o celdas, de la lista, cuyo valor sea el mayor de entre todas las celdas de la lista (<strong>5</strong>), su valor temporal correspondiente:</p>
 		<p><strong>ABAJO +1,
 				<br/>DERECHA +1</strong></p>
-		<p>Remove them from the list:</p>
+		<p>Y sacarlas de la lista:</p>
 		<table>
 			<thead>
 				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
@@ -388,24 +388,24 @@ La lista está vacía.
 		</table>
 	</li>
 	<li>
-In this case, the list is not empty, so jump back to action 3.
+En este caso, la lista no ha quedado vacía, así que se vuelve a 3.
 	</li>
 </ol>
 <ol start='3'>
 	<li>
-		<p>Compare the current cell's remaining value (<strong>6</strong>) with the greatest from the list (<strong>0</strong>):</p>
+		<p>Comparar el valor que queda en la celda actual (<strong>6</strong>) con el mayor valor de entre todas las celdas de la lista (<strong>0</strong>):</p>
 		<p><strong>6 - 0 = 6</strong></p>
 	</li>
 	<li>
-		<p>Subtract the difference from the current cell's value:</p>
+		<p>Tomar la diferencia entre estos dos valores y restarla del valor de la celda actual:</p>
 		<p><strong>6 - 6 = 0</strong></p>
-		<p>Divide it between the remaining neighbors in the list (<strong>2</strong>) and the current cell:</p>
+		<p>Dividirla, con división entera, entre todas las celdas de la lista (<strong>2</strong>) y la celda actual:</p>
 		<p><strong>6/(2 + 1) = 2</strong></p>
-		<p>Add the remainder (<strong>0</strong>) back to the current cell:</p>
+		<p>El resto de la división (<strong>0</strong>) se devuelve al valor de la celda actual:</p>
 		<p><strong>0 + 6%3 = 0</strong></p>
 	</li>
 	<li>
-		<p>Add the quotient (<strong>2</strong>) to the neighbors' temporary values:</p>
+		<p>Sumar el cociente de la división anterior (<strong>2</strong>) a los valores temporales de cada celda de la lista:</p>
 		<table>
 			<thead>
 				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
@@ -417,14 +417,14 @@ In this case, the list is not empty, so jump back to action 3.
 		</table>
 	</li>
 	<li>
-		<p>Add the quotient to the current cell's value:</p>
+		<p>También sumar este cociente al valor de la celda actual:</p>
 		<p><strong>0 + 2 = 2</strong></p>
 	</li>
 	<li>
-		<p>Transfer to the neighbors with value equal to the greatest in the list (<strong>0</strong>) their corresponding temporary values:</p>
+		<p>Transferir a la celda, o celdas, de la lista, cuyo valor sea el mayor de entre todas las celdas de la lista (<strong>0</strong>), su valor temporal correspondiente:</p>
 		<p><strong>ARRIBA +3,
 				<br/>IZQUIERDA +3</strong></p>
-		<p>Remove them from the list:</p>
+		<p>Y sacarlas de la lista</p>
 		<table>
 			<thead>
 				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
