@@ -245,15 +245,15 @@ La lista está vacía.
 		<p><strong>21 - 20 = 1</strong></p>
 	</li>
 	<li>
-		<p>Subtract the difference from the current cell's value:</p>
+		<p>Tomar la diferencia entre estos dos valores, restarla del valor de la celda actual:</p>
 		<p><strong>21 - 1 = 20</strong></p>
-		<p>Divide it between the neighbors in the list (<strong>4</strong>) and the current cell:</p>
+		<p>Dividirla, con división entera, entre todas las celdas de la lista (<strong>4</strong>) y la celda actual:</p>
 		<p><strong>1/(4 + 1) = 0</strong></p>
-		<p>Add the remainder (<strong>1</strong>) back to the current cell:</p>
+		<p>El resto de la división (<strong>1</strong>) se devuelve al valor de la celda actual:</p>
 		<p><strong>20 + 1%5 = 21</strong></p>
 	</li>
 	<li>
-		<p>Add the quotient (<strong>0</strong>) to the neighbors' temporary values:</p>
+		<p>Sumar el cociente de la división anterior (<strong>0</strong>) a los valores temporales de cada celda de la lista:</p>
 		<table>
 			<thead>
 				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
@@ -267,16 +267,16 @@ La lista está vacía.
 		</table>
 	</li>
 	<li>
-		<p>Add the quotient to the current cell's value:</p>
+		<p>También sumar este cociente al valor de la celda actual:</p>
 		<p><strong>21 + 0 = 21</strong></p>
 	</li>
 	<li>
-		<p>Transfer to the neighbors with value equal to the greatest in the list (<strong>0</strong>) their corresponding temporary values:</p>
+		<p>Transferir a la celda, o celdas, de la lista, cuyo valor sea el mayor de entre todas las celdas de la lista (<strong>0</strong>), su valor temporal correspondiente:</p>
 		<p><strong>ARRIBA +0,
 				<br/>ABAJO +0,
 				<br/>IZQUIERDA +0,
 				<br/>DERECHA +0</strong></p>
-		<p>Remove them from the list:</p>
+		<p>Y sacarlas de la lista:</p>
 		<table>
 			<thead>
 				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
@@ -289,8 +289,8 @@ La lista está vacía.
 	<li>La lista está vacía.
 	</li>
 </ol>
-<p>In this case, the actions have no effect.</p>
-<p>The resulting configuration is as follows:</p>
+<p>En este caso, las acciones no surten ningún efecto.</p>
+<p>La configuración resultante es la siguiente:</p>
 
 <h3>Paso 2</h3>
 <table class='five'>
@@ -310,12 +310,12 @@ La lista está vacía.
 		<td>&nbsp;</td><td>&nbsp;</td><td>5</td><td>&nbsp;</td><td>&nbsp;</td>
 	</tr>
 </table>
-<p>Note that the corner cells with value 10 received value 5 from two of their neighbors. These values are added up to get the resulting value.</p>
-<p>Perform the actions again:</p>
-<h4>Top left corner with value 10:</h4>
+<p>Cabe destacar que las celdas de las esquinas, con valor 10, han recibido un valor de 5 de dos de sus vecinas. Estos valores se suman para obtener el valor resultante.</p>
+<p>Ejecutar las acciones de nuevo:</p>
+<h4>Celda de la esquina superior izquierda con valor 10:</h4>
 <ol>
 	<li>
-		<p>In this case, all neighbors are smaller but with two different values</p>
+		<p>En este caso, todas las vecinas tienen menor valor pero con dos valores distintos:</p>
 		<table>
 			<thead>
 				<tr><th>Vecina</th><th>Valor</th></tr>
