@@ -6,18 +6,17 @@
 <ol>
 	<li>Fer una llista de les cel·les veïnes, del veïnatge de von Neumann, el valor del qual sigui menor al de la cel·la actual. Si cap cel·la compleix aquesta condició, no executar cap més acció.</li>
 	<li>Crear un valor temporal per a cada cel·la de la llista anterior, inicialitzat a zero.</li>
-	<li>
-Comparar el valor de la cel·la actual amb el major valor d'entre totes les cel·les de la llista.</li>
+	<li>Comparar el valor de la cel·la actual amb el major valor d'entre totes les cel·les de la llista.</li>
 	<li>Prendre la diferència entre aquests dos valors, restar-la del valor de la cel·la actual i dividir-la, amb divisió entera, entre totes les cel·les de la llista i la cel·la actual. El residu de la divisió es retorna al valor de la cel·la actual.</li>
-	<li>Sumar el cociente de la división anterior a los valores temporales de cada celda de la lista.</li>
-	<li>También sumar este cociente al valor de la celda actual.</li>
-	<li>Transferir a la celda, o celdas, de la lista, cuyo valor sea el mayor de entre todas las celdas de la lista, su valor temporal correspondiente. Y sacarlas de la lista.</li>
-	<li>Si la lista no ha quedado vacía, volver a la acción 3. Cabe destacar que el valor de la celda actual puede haberse reducido, mientras que el valor de las celdas que quedan en la lista no ha cambiado. Solo sus valores temporales pueden haber aumentado.</li>
+	<li>Sumar el quocient de la divisió anterior als valors temporals de cada cel·la de la llista.</li>
+	<li>També sumar aquest quocient al valor de la cel·la actual.</li>
+	<li>Transferir a la cel·la, o cel·les, de la llista, el valor de les quals sigui el major d'entre totes les cel·les de la llista, el seu valor temporal corresponent. I treure-les de la llista.</li>
+	<li>Si la llista no ha quedat buida, tornar a l'acció 3. Cal destacar que el valor de la cel·la actual pot haver-se reduït, mentre que el valor de les cel·les que queden a la llista no ha canviat. Només els seus valors temporals poden haver augmentat.</li>
 </ol>
-<p>Los valores de las celdas de la cuadrícula, en el siguiente paso del modelo, son el resultado de sumar al valor restante de cada una, los valores que les han transferido sus celdas vecinas.</p>
-<p>Debido a que el valor que una celda transfiere a una de sus vecinas depende de los valores de sus otras vecinas, no basta con solo conocer el valor de una celda y su vecindad de von Neumann, en un paso dado, para calcular el valor que esta celda tendrá en el siguiente paso.</p>
+<p>Els valors de les cel·les de la quadrícula, en el següent pas del model, són el resultat de sumar al valor restant de cadascuna, els valors que els han transferit les seves cel·les veïnes.</p>
+<p>Ja que el valor que una cel·la transfereix a una de les seves veïnes depèn dels valors de les seves altres veïnes, no n'hi ha prou amb només conèixer el valor d'una cel·la i el seu veïnatge de von Neumann, en un pas donat, per a calcular el valor que aquesta cel·la tindrà en el següent pas.</p>
 
-<h2>Ejemplo en 2D:</h2>
+<h2>Exemple en 2D:</h2>
 
 <h3>Paso 0</h3>
 <table class='three'>
