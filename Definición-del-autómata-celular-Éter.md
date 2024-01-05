@@ -1,5 +1,5 @@
 <h1>Éter</h1>
-<p>Autómata celular en el cual cada celda de la cuadrícula tiene un valor entero. 
+<p>Autómata celular en el cual cada celda de la cuadrícula tiene un valor numérico entero. 
 Este valor se transfiere entre celdas vecinas siguiendo un conjunto de reglas. El valor total de la cuadrícula siempre se conserva.</p>
 
 <h2>Definición:</h2>
