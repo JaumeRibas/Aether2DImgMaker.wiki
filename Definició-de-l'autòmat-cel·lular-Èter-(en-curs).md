@@ -4,7 +4,7 @@
 <h2>Definició:</h2>
 <p>A cada pas, les següents accions s'executen per a cada cel·la:</p>
 <ol>
-	<li>Fer una llista de les cel·les veïnes, del veïnatge de von Neumann, el valor del qual sigui menor al de la cel·la actual. Si cap cel·la compleix aquesta condició, no executar cap més acció.</li>
+	<li>Fer una llista de les cel·les veïnes, del veïnatge de von Neumann, amb valor menor al de la cel·la actual. Si cap cel·la compleix aquesta condició, no executar cap més acció.</li>
 	<li>Crear un valor temporal per a cada cel·la de la llista anterior, inicialitzat a zero.</li>
 	<li>Comparar el valor de la cel·la actual amb el major valor d'entre totes les cel·les de la llista.</li>
 	<li>Prendre la diferència entre aquests dos valors, restar-la del valor de la cel·la actual i dividir-la, amb divisió entera, entre totes les cel·les de la llista i la cel·la actual. El residu de la divisió es retorna al valor de la cel·la actual.</li>
@@ -34,7 +34,8 @@
 <h4>Ejecutar las acciones para la celda con valor 101:</h4>
 <ol>
 	<li>
-		<p>Hacer una lista de las celdas vecinas, de la vecindad de von Neumann, cuyo valor sea menor al de la celda actual. En este ejemplo, las cuatro vecinas tienen un valor menor (<strong>0</strong>):</p>
+		<p>
+Fer una llista de les cel·les veïnes, del veïnatge de von Neumann, amb valor menor al de la cel·la actual. En aquest exemple, les quatre veïnes tenen un valor menor (<strong>0</strong>):</p>
 		<table>
 			<thead>
 				<tr><th>Veïna</th><th>Valor</th></tr>
@@ -210,7 +211,7 @@ La llista està buida.
 <h4>Celda central con valor 21:</h4>
 <ol>
 	<li>
-		<p>Hacer una lista de las celdas vecinas, de la vecindad de von Neumann, cuyo valor sea menor al de la celda actual:</p>
+		<p>Fer una llista de les cel·les veïnes, del veïnatge de von Neumann, amb valor menor al de la cel·la actual:</p>
 		<table>
 			<thead>
 				<tr><th>Veïna</th><th>Valor</th></tr>
