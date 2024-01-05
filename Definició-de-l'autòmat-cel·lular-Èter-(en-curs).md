@@ -30,8 +30,9 @@
 		<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
 	</tr>
 </table>
-<p>Empieza con una cuadrícula infinita dónde todas las celdas tienen valor 0, excepto una celda que tiene valor 101.</p>
-<h4>Ejecutar las acciones para la celda con valor 101:</h4>
+<p>
+Comença amb una quadrícula infinita on totes les cel·les tenen valor 0, excepte una cel·la que té valor 101.</p>
+<h4>Executar les accions per a la cel·la amb valor 101:</h4>
 <ol>
 	<li>
 		<p>
@@ -49,7 +50,7 @@ Fer una llista de les cel·les veïnes, del veïnatge de von Neumann, amb valor 
 		</table>
 	</li>
 	<li>
-		<p>Crear valores temporales:</p>
+		<p>Crear valors temporals:</p>
 		<table>
 			<thead>
 				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
@@ -63,13 +64,13 @@ Fer una llista de les cel·les veïnes, del veïnatge de von Neumann, amb valor 
 		</table>
 	</li>
 	<li>
-		<p>Comparar el valor de la celda actual (<strong>101</strong>) con el mayor valor de entre todas las celdas de la lista (<strong>0</strong>):</p>
+		<p>Comparar el valor de la cel·la actual (<strong>101</strong>) amb el valor més gran d'entre totes les cel·les de la llista (<strong>0</strong>):</p>
 		<p><strong>101 - 0 = 101</strong></p>
 	</li>
 	<li>
-		<p>Tomar la diferencia entre estos dos valores y restarla del valor de la celda actual:</p>
+		<p>Prendre la diferència entre aquests dos valors, restar-la del valor de la cel·la actual:</p>
 		<p><strong>101 - 101 = 0</strong></p>
-		<p>Dividirla, con división entera, entre todas las celdas de la lista (<strong>4</strong>) y la celda actual:</p>
+		<p>Dividir-la, amb divisió entera, entre totes les cel·les de la llista (<strong>4</strong>) i la cel·la actual:</p>
 		<p><strong>101/(4 + 1) = 20</strong></p>
 		<p>El resto de la división (<strong>1</strong>) se devuelve al valor de la celda actual:</p>
 		<p><strong>0 + 101%5 = 1</strong></p>
@@ -149,7 +150,7 @@ La llista està buida.
 		</table>
 	</li>
 	<li>
-		<p>Crear valores temporales:</p>
+		<p>Crear valors temporals:</p>
 		<table>
 			<thead>
 				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
@@ -162,13 +163,13 @@ La llista està buida.
 		</table>
 	</li>
 	<li>
-		<p>Comparar el valor de la celda actual (<strong>20</strong>) con el mayor valor de entre todas las celdas de la lista (<strong>0</strong>):</p>
+		<p>Comparar el valor de la cel·la actual (<strong>20</strong>) amb el valor més gran d'entre totes les cel·les de la llista (<strong>0</strong>):</p>
 		<p><strong>20 - 0 = 20</strong></p>
 	</li>
 	<li>
-		<p>Tomar la diferencia entre estos dos valores y restarla del valor de la celda actual:</p>
+		<p>Prendre la diferència entre aquests dos valors, restar-la del valor de la cel·la actual:</p>
 		<p><strong>20 - 20 = 0</strong></p>
-		<p>Dividirla, con división entera, entre todas las celdas de la lista (<strong>3</strong>) y la celda actual:</p>
+		<p>Dividir-la, amb divisió entera, entre totes les cel·les de la llista (<strong>3</strong>) i la cel·la actual:</p>
 		<p><strong>20/(3 + 1) = 5</strong></p>
 		<p>El resto de la división (<strong>0</strong>) se devuelve al valor de la celda actual:</p>
 		<p><strong>0 + 20%4 = 0</strong></p>
@@ -225,7 +226,7 @@ La llista està buida.
 		</table>
 	</li>
 	<li>
-		<p>Crear valores temporales:</p>
+		<p>Crear valors temporals:</p>
 		<table>
 			<thead>
 				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
@@ -239,13 +240,13 @@ La llista està buida.
 		</table>
 	</li>
 	<li>
-		<p>Comparar el valor de la celda actual (<strong>21</strong>) con el mayor valor de entre todas las celdas de la lista (<strong>20</strong>):</p>
+		<p>Comparar el valor de la cel·la actual (<strong>21</strong>) amb el valor més gran d'entre totes les cel·les de la llista (<strong>20</strong>):</p>
 		<p><strong>21 - 20 = 1</strong></p>
 	</li>
 	<li>
 		<p>Tomar la diferencia entre estos dos valores, restarla del valor de la celda actual:</p>
 		<p><strong>21 - 1 = 20</strong></p>
-		<p>Dividirla, con división entera, entre todas las celdas de la lista (<strong>4</strong>) y la celda actual:</p>
+		<p>Dividir-la, amb divisió entera, entre totes les cel·les de la llista (<strong>4</strong>) i la cel·la actual:</p>
 		<p><strong>1/(4 + 1) = 0</strong></p>
 		<p>El resto de la división (<strong>1</strong>) se devuelve al valor de la celda actual:</p>
 		<p><strong>20 + 1%5 = 21</strong></p>
@@ -326,7 +327,7 @@ La llista està buida.
 		</table>
 	</li>
 	<li>
-		<p>Crear valores temporales:</p>
+		<p>Crear valors temporals:</p>
 		<table>
 			<thead>
 				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
@@ -340,13 +341,13 @@ La llista està buida.
 		</table>
 	</li>
 	<li>
-		<p>Comparar el valor de la celda actual (<strong>10</strong>) con el mayor valor de entre todas las celdas de la lista (<strong>5</strong>):</p>
+		<p>Comparar el valor de la cel·la actual (<strong>10</strong>) amb el valor més gran d'entre totes les cel·les de la llista (<strong>5</strong>):</p>
 		<p><strong>10 - 5 = 5</strong></p>
 	</li>
 	<li>
-		<p>Tomar la diferencia entre estos dos valores y restarla del valor de la celda actual:</p>
+		<p>Prendre la diferència entre aquests dos valors, restar-la del valor de la cel·la actual:</p>
 		<p><strong>10 - 5 = 5</strong></p>
-		<p>Dividirla, con división entera, entre todas las celdas de la lista (<strong>4</strong>) y la celda actual:</p>
+		<p>Dividir-la, amb divisió entera, entre totes les cel·les de la llista (<strong>4</strong>) i la cel·la actual:</p>
 		<p><strong>5/(4 + 1) = 1</strong></p>
 		<p>El resto de la división (<strong>0</strong>) se devuelve al valor de la celda actual:</p>
 		<p><strong>5 + 5%5 = 5</strong></p>
@@ -390,13 +391,13 @@ En este caso, la lista no ha quedado vacía, así que se vuelve a la acción 3.
 </ol>
 <ol start='3'>
 	<li>
-		<p>Comparar el valor que queda en la celda actual (<strong>6</strong>) con el mayor valor de entre todas las celdas de la lista (<strong>0</strong>):</p>
+		<p>Comparar el valor que queda en la celda actual (<strong>6</strong>) amb el valor més gran d'entre totes les cel·les de la llista (<strong>0</strong>):</p>
 		<p><strong>6 - 0 = 6</strong></p>
 	</li>
 	<li>
-		<p>Tomar la diferencia entre estos dos valores y restarla del valor de la celda actual:</p>
+		<p>Prendre la diferència entre aquests dos valors, restar-la del valor de la cel·la actual:</p>
 		<p><strong>6 - 6 = 0</strong></p>
-		<p>Dividirla, con división entera, entre todas las celdas de la lista (<strong>2</strong>) y la celda actual:</p>
+		<p>Dividir-la, amb divisió entera, entre totes les cel·les de la llista (<strong>2</strong>) i la cel·la actual:</p>
 		<p><strong>6/(2 + 1) = 2</strong></p>
 		<p>El resto de la división (<strong>0</strong>) se devuelve al valor de la celda actual:</p>
 		<p><strong>0 + 6%3 = 0</strong></p>
