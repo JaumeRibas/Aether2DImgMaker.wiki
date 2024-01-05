@@ -37,7 +37,7 @@
 		<p>Hacer una lista de las celdas vecinas, de la vecindad de von Neumann, cuyo valor sea menor al de la celda actual. En este ejemplo, las cuatro vecinas tienen un valor menor (<strong>0</strong>):</p>
 		<table>
 			<thead>
-				<tr><th>Vecina</th><th>Valor</th></tr>
+				<tr><th>Veïna</th><th>Valor</th></tr>
 			</thead>
 			<tbody>
 				<tr><td>DALT</td><td>0</td></tr>
@@ -51,7 +51,7 @@
 		<p>Crear valores temporales:</p>
 		<table>
 			<thead>
-				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
+				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
 				<tr><td>DALT</td><td>0</td><td>0</td></tr>
@@ -77,7 +77,7 @@
 		<p>Sumar el cociente de la división anterior (<strong>20</strong>) a los valores temporales de cada celda de la lista:</p>
 		<table>
 			<thead>
-				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
+				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
 				<tr><td>DALT</td><td>0</td><td>20</td></tr>
@@ -100,7 +100,7 @@
 		<p>Y sacarlas de la lista:</p>
 		<table>
 			<thead>
-				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
+				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
 				<tr><td></td><td></td><td></td></tr>
@@ -108,7 +108,7 @@
 		</table>
 	</li>
 	<li>
-La lista está vacía.
+La llista està buida.
 	</li>
 </ol>
 <p>La configuración resultante es la siguiente:</p>
@@ -138,7 +138,7 @@ La lista está vacía.
 		<p>En este caso, solo añadimos tres celdas vecinas a la lista, ya que la otra vecina tiene un valor mayor que el de la celda actual (<strong>BAIX: 21</strong>):</p>
 		<table>
 			<thead>
-				<tr><th>Vecina</th><th>Valor</th></tr>
+				<tr><th>Veïna</th><th>Valor</th></tr>
 			</thead>
 			<tbody>
 				<tr><td>DALT</td><td>0</td></tr>
@@ -151,7 +151,7 @@ La lista está vacía.
 		<p>Crear valores temporales:</p>
 		<table>
 			<thead>
-				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
+				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
 				<tr><td>DALT</td><td>0</td><td>0</td></tr>
@@ -176,7 +176,7 @@ La lista está vacía.
 		<p>Sumar el cociente de la división anterior (<strong>5</strong>) a los valores temporales de cada celda de la lista:</p>
 		<table>
 			<thead>
-				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
+				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
 				<tr><td>DALT</td><td>0</td><td>5</td></tr>
@@ -197,16 +197,14 @@ La lista está vacía.
 		<p>Y sacarlas de la lista:</p>
 		<table>
 			<thead>
-				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
+				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
 				<tr><td></td><td></td><td></td></tr>
 			</tbody>
 		</table>
 	</li>
-	<li>
-La lista está vacía.
-	</li>
+	<li>La llista està buida.</li>
 </ol>
 <p>Para todas las demás celdas con valor 20, las acciones serán equivalentes a las anteriores, solo cambiando las direcciones de las vecinas.</p>
 <h4>Celda central con valor 21:</h4>
@@ -215,7 +213,7 @@ La lista está vacía.
 		<p>Hacer una lista de las celdas vecinas, de la vecindad de von Neumann, cuyo valor sea menor al de la celda actual:</p>
 		<table>
 			<thead>
-				<tr><th>Vecina</th><th>Valor</th></tr>
+				<tr><th>Veïna</th><th>Valor</th></tr>
 			</thead>
 			<tbody>
 				<tr><td>DALT</td><td>20</td></tr>
@@ -229,7 +227,7 @@ La lista está vacía.
 		<p>Crear valores temporales:</p>
 		<table>
 			<thead>
-				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
+				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
 				<tr><td>DALT</td><td>20</td><td>0</td></tr>
@@ -255,7 +253,7 @@ La lista está vacía.
 		<p>Sumar el cociente de la división anterior (<strong>0</strong>) a los valores temporales de cada celda de la lista:</p>
 		<table>
 			<thead>
-				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
+				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
 				<tr><td>DALT</td><td>20</td><td>0</td></tr>
@@ -278,15 +276,14 @@ La lista está vacía.
 		<p>Y sacarlas de la lista:</p>
 		<table>
 			<thead>
-				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
+				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
 				<tr><td></td><td></td><td></td></tr>
 			</tbody>
 		</table>
 	</li>
-	<li>La lista está vacía.
-	</li>
+	<li>La llista està buida.</li>
 </ol>
 <p>En este caso, las acciones no surten ningún efecto.</p>
 <p>La configuración resultante es la siguiente:</p>
@@ -317,7 +314,7 @@ La lista está vacía.
 		<p>En este caso, todas las vecinas tienen menor valor pero con dos valores distintos:</p>
 		<table>
 			<thead>
-				<tr><th>Vecina</th><th>Valor</th></tr>
+				<tr><th>Veïna</th><th>Valor</th></tr>
 			</thead>
 			<tbody>
 				<tr><td>DALT</td><td>0</td></tr>
@@ -331,7 +328,7 @@ La lista está vacía.
 		<p>Crear valores temporales:</p>
 		<table>
 			<thead>
-				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
+				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
 				<tr><td>DALT</td><td>0</td><td>0</td></tr>
@@ -357,7 +354,7 @@ La lista está vacía.
 		<p>Sumar el cociente de la división anterior (<strong>1</strong>) a los valores temporales de cada celda de la lista:</p>
 		<table>
 			<thead>
-				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
+				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
 				<tr><td>DALT</td><td>0</td><td>1</td></tr>
@@ -378,7 +375,7 @@ La lista está vacía.
 		<p>Y sacarlas de la lista:</p>
 		<table>
 			<thead>
-				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
+				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
 				<tr><td>DALT</td><td>0</td><td>1</td></tr>
@@ -407,7 +404,7 @@ En este caso, la lista no ha quedado vacía, así que se vuelve a la acción 3.
 		<p>Sumar el cociente de la división anterior (<strong>2</strong>) a los valores temporales de cada celda de la lista:</p>
 		<table>
 			<thead>
-				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
+				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
 				<tr><td>DALT</td><td>0</td><td>3</td></tr>
@@ -426,15 +423,14 @@ En este caso, la lista no ha quedado vacía, así que se vuelve a la acción 3.
 		<p>Y sacarlas de la lista</p>
 		<table>
 			<thead>
-				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
+				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
 				<tr><td></td><td></td><td></td></tr>
 			</tbody>
 		</table>
 	</li>
-	<li>La lista está vacía.
-	</li>
+	<li>La llista està buida.</li>
 </ol>
 <p>Ejecutar las acciones para el resto de celdas para obtener la configuración del siguiente paso:</p>
 
