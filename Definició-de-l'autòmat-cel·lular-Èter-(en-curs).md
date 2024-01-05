@@ -10,7 +10,7 @@
 	<li>Prendre la diferència entre aquests dos valors, restar-la del valor de la cel·la actual i dividir-la, amb divisió entera, entre totes les cel·les de la llista i la cel·la actual. El residu de la divisió es retorna al valor de la cel·la actual.</li>
 	<li>Sumar el quocient de la divisió anterior als valors temporals de cada cel·la de la llista.</li>
 	<li>També sumar aquest quocient al valor de la cel·la actual.</li>
-	<li>Transferir a la cel·la, o cel·les, de la llista, el valor de les quals sigui el major d'entre totes les cel·les de la llista, el seu valor temporal corresponent. I treure-les de la llista.</li>
+	<li>Transferir a la cel·la, o cel·les, de la llista, amb valor igual al valor més gran d'entre totes les cel·les de la llista, el seu valor temporal corresponent. I treure-les de la llista.</li>
 	<li>Si la llista no ha quedat buida, tornar a l'acció 3. Cal destacar que el valor de la cel·la actual pot haver-se reduït, mentre que el valor de les cel·les que queden a la llista no ha canviat. Només els seus valors temporals poden haver augmentat.</li>
 </ol>
 <p>Els valors de les cel·les de la quadrícula, en el següent pas del model, són el resultat de sumar al valor restant de cadascuna, els valors que els han transferit les seves cel·les veïnes.</p>
@@ -18,7 +18,7 @@
 
 <h2>Exemple en 2D:</h2>
 
-<h3>Paso 0</h3>
+<h3>Pas 0</h3>
 <table class='three'>
 	<tr>
 		<td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;&nbsp;</td><td>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
@@ -40,10 +40,10 @@
 				<tr><th>Vecina</th><th>Valor</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>ARRIBA</td><td>0</td></tr>
-				<tr><td>ABAJO</td><td>0</td></tr>
-				<tr><td>IZQUIERDA</td><td>0</td></tr>
-				<tr><td>DERECHA</td><td>0</td></tr>
+				<tr><td>DALT</td><td>0</td></tr>
+				<tr><td>BAIX</td><td>0</td></tr>
+				<tr><td>ESQUERRA</td><td>0</td></tr>
+				<tr><td>DRETA</td><td>0</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -54,10 +54,10 @@
 				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>ARRIBA</td><td>0</td><td>0</td></tr>
-				<tr><td>ABAJO</td><td>0</td><td>0</td></tr>
-				<tr><td>IZQUIERDA</td><td>0</td><td>0</td></tr>
-				<tr><td>DERECHA</td><td>0</td><td>0</td></tr>
+				<tr><td>DALT</td><td>0</td><td>0</td></tr>
+				<tr><td>BAIX</td><td>0</td><td>0</td></tr>
+				<tr><td>ESQUERRA</td><td>0</td><td>0</td></tr>
+				<tr><td>DRETA</td><td>0</td><td>0</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -80,10 +80,10 @@
 				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>ARRIBA</td><td>0</td><td>20</td></tr>
-				<tr><td>ABAJO</td><td>0</td><td>20</td></tr>
-				<tr><td>IZQUIERDA</td><td>0</td><td>20</td></tr>
-				<tr><td>DERECHA</td><td>0</td><td>20</td></tr>
+				<tr><td>DALT</td><td>0</td><td>20</td></tr>
+				<tr><td>BAIX</td><td>0</td><td>20</td></tr>
+				<tr><td>ESQUERRA</td><td>0</td><td>20</td></tr>
+				<tr><td>DRETA</td><td>0</td><td>20</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -93,10 +93,10 @@
 	</li>
 	<li>
 		<p>Transferir a la celda, o celdas, de la lista, cuyo valor sea el mayor de entre todas las celdas de la lista (<strong>0</strong>), su valor temporal correspondiente:</p>
-		<p><strong>ARRIBA +20,
-				<br/>ABAJO +20,
-				<br/>IZQUIERDA +20,
-				<br/>DERECHA +20</strong></p>
+		<p><strong>DALT +20,
+				<br/>BAIX +20,
+				<br/>ESQUERRA +20,
+				<br/>DRETA +20</strong></p>
 		<p>Y sacarlas de la lista:</p>
 		<table>
 			<thead>
@@ -113,7 +113,7 @@ La lista está vacía.
 </ol>
 <p>La configuración resultante es la siguiente:</p>
 
-<h3>Paso 1</h3>
+<h3>Pas 1</h3>
 <table class='five'>
 	<tr>
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
@@ -135,15 +135,15 @@ La lista está vacía.
 <h4>Celda superior con valor 20:</h4>
 <ol>
 	<li>
-		<p>En este caso, solo añadimos tres celdas vecinas a la lista, ya que la otra vecina tiene un valor mayor que el de la celda actual (<strong>ABAJO: 21</strong>):</p>
+		<p>En este caso, solo añadimos tres celdas vecinas a la lista, ya que la otra vecina tiene un valor mayor que el de la celda actual (<strong>BAIX: 21</strong>):</p>
 		<table>
 			<thead>
 				<tr><th>Vecina</th><th>Valor</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>ARRIBA</td><td>0</td></tr>
-				<tr><td>IZQUIERDA</td><td>0</td></tr>
-				<tr><td>DERECHA</td><td>0</td></tr>
+				<tr><td>DALT</td><td>0</td></tr>
+				<tr><td>ESQUERRA</td><td>0</td></tr>
+				<tr><td>DRETA</td><td>0</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -154,9 +154,9 @@ La lista está vacía.
 				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>ARRIBA</td><td>0</td><td>0</td></tr>
-				<tr><td>IZQUIERDA</td><td>0</td><td>0</td></tr>
-				<tr><td>DERECHA</td><td>0</td><td>0</td></tr>
+				<tr><td>DALT</td><td>0</td><td>0</td></tr>
+				<tr><td>ESQUERRA</td><td>0</td><td>0</td></tr>
+				<tr><td>DRETA</td><td>0</td><td>0</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -179,9 +179,9 @@ La lista está vacía.
 				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>ARRIBA</td><td>0</td><td>5</td></tr>
-				<tr><td>IZQUIERDA</td><td>0</td><td>5</td></tr>
-				<tr><td>DERECHA</td><td>0</td><td>5</td></tr>
+				<tr><td>DALT</td><td>0</td><td>5</td></tr>
+				<tr><td>ESQUERRA</td><td>0</td><td>5</td></tr>
+				<tr><td>DRETA</td><td>0</td><td>5</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -191,9 +191,9 @@ La lista está vacía.
 	</li>
 	<li>
 		<p>Transferir a la celda, o celdas, de la lista, cuyo valor sea el mayor de entre todas las celdas de la lista (<strong>0</strong>), su valor temporal correspondiente:</p>
-		<p><strong>ARRIBA +5,
-				<br/>IZQUIERDA +5,
-				<br/>DERECHA +5</strong></p>
+		<p><strong>DALT +5,
+				<br/>ESQUERRA +5,
+				<br/>DRETA +5</strong></p>
 		<p>Y sacarlas de la lista:</p>
 		<table>
 			<thead>
@@ -218,10 +218,10 @@ La lista está vacía.
 				<tr><th>Vecina</th><th>Valor</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>ARRIBA</td><td>20</td></tr>
-				<tr><td>ABAJO</td><td>20</td></tr>
-				<tr><td>IZQUIERDA</td><td>20</td></tr>
-				<tr><td>DERECHA</td><td>20</td></tr>
+				<tr><td>DALT</td><td>20</td></tr>
+				<tr><td>BAIX</td><td>20</td></tr>
+				<tr><td>ESQUERRA</td><td>20</td></tr>
+				<tr><td>DRETA</td><td>20</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -232,10 +232,10 @@ La lista está vacía.
 				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>ARRIBA</td><td>20</td><td>0</td></tr>
-				<tr><td>ABAJO</td><td>20</td><td>0</td></tr>
-				<tr><td>IZQUIERDA</td><td>20</td><td>0</td></tr>
-				<tr><td>DERECHA</td><td>20</td><td>0</td></tr>
+				<tr><td>DALT</td><td>20</td><td>0</td></tr>
+				<tr><td>BAIX</td><td>20</td><td>0</td></tr>
+				<tr><td>ESQUERRA</td><td>20</td><td>0</td></tr>
+				<tr><td>DRETA</td><td>20</td><td>0</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -258,10 +258,10 @@ La lista está vacía.
 				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>ARRIBA</td><td>20</td><td>0</td></tr>
-				<tr><td>ABAJO</td><td>20</td><td>0</td></tr>
-				<tr><td>IZQUIERDA</td><td>20</td><td>0</td></tr>
-				<tr><td>DERECHA</td><td>20</td><td>0</td></tr>
+				<tr><td>DALT</td><td>20</td><td>0</td></tr>
+				<tr><td>BAIX</td><td>20</td><td>0</td></tr>
+				<tr><td>ESQUERRA</td><td>20</td><td>0</td></tr>
+				<tr><td>DRETA</td><td>20</td><td>0</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -271,10 +271,10 @@ La lista está vacía.
 	</li>
 	<li>
 		<p>Transferir a la celda, o celdas, de la lista, cuyo valor sea el mayor de entre todas las celdas de la lista (<strong>0</strong>), su valor temporal correspondiente:</p>
-		<p><strong>ARRIBA +0,
-				<br/>ABAJO +0,
-				<br/>IZQUIERDA +0,
-				<br/>DERECHA +0</strong></p>
+		<p><strong>DALT +0,
+				<br/>BAIX +0,
+				<br/>ESQUERRA +0,
+				<br/>DRETA +0</strong></p>
 		<p>Y sacarlas de la lista:</p>
 		<table>
 			<thead>
@@ -291,7 +291,7 @@ La lista está vacía.
 <p>En este caso, las acciones no surten ningún efecto.</p>
 <p>La configuración resultante es la siguiente:</p>
 
-<h3>Paso 2</h3>
+<h3>Pas 2</h3>
 <table class='five'>
 	<tr>
 		<td>&nbsp;</td><td>&nbsp;</td><td>5</td><td>&nbsp;</td><td>&nbsp;</td>
@@ -320,10 +320,10 @@ La lista está vacía.
 				<tr><th>Vecina</th><th>Valor</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>ARRIBA</td><td>0</td></tr>
-				<tr><td>ABAJO</td><td>5</td></tr>
-				<tr><td>IZQUIERDA</td><td>0</td></tr>
-				<tr><td>DERECHA</td><td>5</td></tr>
+				<tr><td>DALT</td><td>0</td></tr>
+				<tr><td>BAIX</td><td>5</td></tr>
+				<tr><td>ESQUERRA</td><td>0</td></tr>
+				<tr><td>DRETA</td><td>5</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -334,10 +334,10 @@ La lista está vacía.
 				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>ARRIBA</td><td>0</td><td>0</td></tr>
-				<tr><td>ABAJO</td><td>5</td><td>0</td></tr>
-				<tr><td>IZQUIERDA</td><td>0</td><td>0</td></tr>
-				<tr><td>DERECHA</td><td>5</td><td>0</td></tr>
+				<tr><td>DALT</td><td>0</td><td>0</td></tr>
+				<tr><td>BAIX</td><td>5</td><td>0</td></tr>
+				<tr><td>ESQUERRA</td><td>0</td><td>0</td></tr>
+				<tr><td>DRETA</td><td>5</td><td>0</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -360,10 +360,10 @@ La lista está vacía.
 				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>ARRIBA</td><td>0</td><td>1</td></tr>
-				<tr><td>ABAJO</td><td>5</td><td>1</td></tr>
-				<tr><td>IZQUIERDA</td><td>0</td><td>1</td></tr>
-				<tr><td>DERECHA</td><td>5</td><td>1</td></tr>
+				<tr><td>DALT</td><td>0</td><td>1</td></tr>
+				<tr><td>BAIX</td><td>5</td><td>1</td></tr>
+				<tr><td>ESQUERRA</td><td>0</td><td>1</td></tr>
+				<tr><td>DRETA</td><td>5</td><td>1</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -373,16 +373,16 @@ La lista está vacía.
 	</li>
 	<li>
 		<p>Transferir a la celda, o celdas, de la lista, cuyo valor sea el mayor de entre todas las celdas de la lista (<strong>5</strong>), su valor temporal correspondiente:</p>
-		<p><strong>ABAJO +1,
-				<br/>DERECHA +1</strong></p>
+		<p><strong>BAIX +1,
+				<br/>DRETA +1</strong></p>
 		<p>Y sacarlas de la lista:</p>
 		<table>
 			<thead>
 				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>ARRIBA</td><td>0</td><td>1</td></tr>
-				<tr><td>IZQUIERDA</td><td>0</td><td>1</td></tr>
+				<tr><td>DALT</td><td>0</td><td>1</td></tr>
+				<tr><td>ESQUERRA</td><td>0</td><td>1</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -410,8 +410,8 @@ En este caso, la lista no ha quedado vacía, así que se vuelve a la acción 3.
 				<tr><th>Vecina</th><th>Valor</th><th>Valor temporal</th></tr>
 			</thead>
 			<tbody>
-				<tr><td>ARRIBA</td><td>0</td><td>3</td></tr>
-				<tr><td>IZQUIERDA</td><td>0</td><td>3</td></tr>
+				<tr><td>DALT</td><td>0</td><td>3</td></tr>
+				<tr><td>ESQUERRA</td><td>0</td><td>3</td></tr>
 			</tbody>
 		</table>
 	</li>
@@ -421,8 +421,8 @@ En este caso, la lista no ha quedado vacía, así que se vuelve a la acción 3.
 	</li>
 	<li>
 		<p>Transferir a la celda, o celdas, de la lista, cuyo valor sea el mayor de entre todas las celdas de la lista (<strong>0</strong>), su valor temporal correspondiente:</p>
-		<p><strong>ARRIBA +3,
-				<br/>IZQUIERDA +3</strong></p>
+		<p><strong>DALT +3,
+				<br/>ESQUERRA +3</strong></p>
 		<p>Y sacarlas de la lista</p>
 		<table>
 			<thead>
@@ -438,7 +438,7 @@ En este caso, la lista no ha quedado vacía, así que se vuelve a la acción 3.
 </ol>
 <p>Ejecutar las acciones para el resto de celdas para obtener la configuración del siguiente paso:</p>
 
-<h3>Paso 3</h3>
+<h3>Pas 3</h3>
 <table class='seven'>
 	<tr>
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>1</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
@@ -464,7 +464,7 @@ En este caso, la lista no ha quedado vacía, así que se vuelve a la acción 3.
 </table>
 <p>Continuar hasta que el valor esté tan repartido que las acciones no surtan ningún efecto.</p>
 
-<h3>Paso 4</h3>
+<h3>Pas 4</h3>
 <table class='nine'>
 	<tr>
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
@@ -495,7 +495,7 @@ En este caso, la lista no ha quedado vacía, así que se vuelve a la acción 3.
 	</tr>
 </table>
 
-<h3>Paso 5</h3>
+<h3>Pas 5</h3>
 <table class='nine'>
 	<tr>
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
@@ -526,7 +526,7 @@ En este caso, la lista no ha quedado vacía, así que se vuelve a la acción 3.
 	</tr>
 </table>
 
-<h3>Paso 6</h3>
+<h3>Pas 6</h3>
 <table class='nine'>
 	<tr>
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>1</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
@@ -558,7 +558,7 @@ En este caso, la lista no ha quedado vacía, así que se vuelve a la acción 3.
 </table>
 
 
-<h3>Paso 7</h3>
+<h3>Pas 7</h3>
 <table class='nine'>
 	<tr>
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>1</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
