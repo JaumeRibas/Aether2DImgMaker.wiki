@@ -72,11 +72,11 @@ Fer una llista de les cel·les veïnes, del veïnatge de von Neumann, amb valor 
 		<p><strong>101 - 101 = 0</strong></p>
 		<p>Dividir-la, amb divisió entera, entre totes les cel·les de la llista (<strong>4</strong>) i la cel·la actual:</p>
 		<p><strong>101/(4 + 1) = 20</strong></p>
-		<p>El resto de la división (<strong>1</strong>) se devuelve al valor de la celda actual:</p>
+		<p>El residu de la divisió (<strong>1</strong>) es retorna al valor de la cel·la actual:</p>
 		<p><strong>0 + 101%5 = 1</strong></p>
 	</li>
 	<li>
-		<p>Sumar el cociente de la división anterior (<strong>20</strong>) a los valores temporales de cada celda de la lista:</p>
+		<p>Sumar el quocient de la divisió anterior (<strong>20</strong>) als valors temporals de cada cel·la de la llista:</p>
 		<table>
 			<thead>
 				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
@@ -90,16 +90,16 @@ Fer una llista de les cel·les veïnes, del veïnatge de von Neumann, amb valor 
 		</table>
 	</li>
 	<li>
-		<p>También sumar este cociente al valor de la celda actual:</p>
+		<p>També sumar aquest quocient al valor de la cel·la actual:</p>
 		<p><strong>1 + 20 = 21</strong></p>
 	</li>
 	<li>
-		<p>Transferir a la celda, o celdas, de la lista, cuyo valor sea el mayor de entre todas las celdas de la lista (<strong>0</strong>), su valor temporal correspondiente:</p>
+		<p>Transferir a la cel·la, o cel·les, de la llista, amb valor igual al valor més gran d'entre totes les cel·les de la llista (<strong>0</strong>), el seu valor temporal corresponent:</p>
 		<p><strong>DALT +20,
 				<br/>BAIX +20,
 				<br/>ESQUERRA +20,
 				<br/>DRETA +20</strong></p>
-		<p>Y sacarlas de la lista:</p>
+		<p>I treure-les de la llista:</p>
 		<table>
 			<thead>
 				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
@@ -113,7 +113,7 @@ Fer una llista de les cel·les veïnes, del veïnatge de von Neumann, amb valor 
 La llista està buida.
 	</li>
 </ol>
-<p>La configuración resultante es la siguiente:</p>
+<p>La configuració resultant és la següent:</p>
 
 <h3>Pas 1</h3>
 <table class='five'>
@@ -171,11 +171,11 @@ La llista està buida.
 		<p><strong>20 - 20 = 0</strong></p>
 		<p>Dividir-la, amb divisió entera, entre totes les cel·les de la llista (<strong>3</strong>) i la cel·la actual:</p>
 		<p><strong>20/(3 + 1) = 5</strong></p>
-		<p>El resto de la división (<strong>0</strong>) se devuelve al valor de la celda actual:</p>
+		<p>El residu de la divisió (<strong>0</strong>) es retorna al valor de la cel·la actual:</p>
 		<p><strong>0 + 20%4 = 0</strong></p>
 	</li>
 	<li>
-		<p>Sumar el cociente de la división anterior (<strong>5</strong>) a los valores temporales de cada celda de la lista:</p>
+		<p>Sumar el quocient de la divisió anterior (<strong>5</strong>) als valors temporals de cada cel·la de la llista:</p>
 		<table>
 			<thead>
 				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
@@ -188,15 +188,15 @@ La llista està buida.
 		</table>
 	</li>
 	<li>
-		<p>También sumar este cociente al valor de la celda actual:</p>
+		<p>També sumar aquest quocient al valor de la cel·la actual:</p>
 		<p><strong>0 + 5 = 5</strong></p>
 	</li>
 	<li>
-		<p>Transferir a la celda, o celdas, de la lista, cuyo valor sea el mayor de entre todas las celdas de la lista (<strong>0</strong>), su valor temporal correspondiente:</p>
+		<p>Transferir a la cel·la, o cel·les, de la llista, amb valor igual al valor més gran d'entre totes les cel·les de la llista (<strong>0</strong>), el seu valor temporal corresponent:</p>
 		<p><strong>DALT +5,
 				<br/>ESQUERRA +5,
 				<br/>DRETA +5</strong></p>
-		<p>Y sacarlas de la lista:</p>
+		<p>I treure-les de la llista:</p>
 		<table>
 			<thead>
 				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
@@ -248,11 +248,11 @@ La llista està buida.
 		<p><strong>21 - 1 = 20</strong></p>
 		<p>Dividir-la, amb divisió entera, entre totes les cel·les de la llista (<strong>4</strong>) i la cel·la actual:</p>
 		<p><strong>1/(4 + 1) = 0</strong></p>
-		<p>El resto de la división (<strong>1</strong>) se devuelve al valor de la celda actual:</p>
+		<p>El residu de la divisió (<strong>1</strong>) es retorna al valor de la cel·la actual:</p>
 		<p><strong>20 + 1%5 = 21</strong></p>
 	</li>
 	<li>
-		<p>Sumar el cociente de la división anterior (<strong>0</strong>) a los valores temporales de cada celda de la lista:</p>
+		<p>Sumar el quocient de la divisió anterior (<strong>0</strong>) als valors temporals de cada cel·la de la llista:</p>
 		<table>
 			<thead>
 				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
@@ -266,16 +266,16 @@ La llista està buida.
 		</table>
 	</li>
 	<li>
-		<p>También sumar este cociente al valor de la celda actual:</p>
+		<p>També sumar aquest quocient al valor de la cel·la actual:</p>
 		<p><strong>21 + 0 = 21</strong></p>
 	</li>
 	<li>
-		<p>Transferir a la celda, o celdas, de la lista, cuyo valor sea el mayor de entre todas las celdas de la lista (<strong>0</strong>), su valor temporal correspondiente:</p>
+		<p>Transferir a la cel·la, o cel·les, de la llista, amb valor igual al valor més gran d'entre totes les cel·les de la llista (<strong>0</strong>), el seu valor temporal corresponent:</p>
 		<p><strong>DALT +0,
 				<br/>BAIX +0,
 				<br/>ESQUERRA +0,
 				<br/>DRETA +0</strong></p>
-		<p>Y sacarlas de la lista:</p>
+		<p>I treure-les de la llista:</p>
 		<table>
 			<thead>
 				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
@@ -288,7 +288,7 @@ La llista està buida.
 	<li>La llista està buida.</li>
 </ol>
 <p>En este caso, las acciones no surten ningún efecto.</p>
-<p>La configuración resultante es la siguiente:</p>
+<p>La configuració resultant és la següent:</p>
 
 <h3>Pas 2</h3>
 <table class='five'>
@@ -349,11 +349,11 @@ La llista està buida.
 		<p><strong>10 - 5 = 5</strong></p>
 		<p>Dividir-la, amb divisió entera, entre totes les cel·les de la llista (<strong>4</strong>) i la cel·la actual:</p>
 		<p><strong>5/(4 + 1) = 1</strong></p>
-		<p>El resto de la división (<strong>0</strong>) se devuelve al valor de la celda actual:</p>
+		<p>El residu de la divisió (<strong>0</strong>) es retorna al valor de la cel·la actual:</p>
 		<p><strong>5 + 5%5 = 5</strong></p>
 	</li>
 	<li>
-		<p>Sumar el cociente de la división anterior (<strong>1</strong>) a los valores temporales de cada celda de la lista:</p>
+		<p>Sumar el quocient de la divisió anterior (<strong>1</strong>) als valors temporals de cada cel·la de la llista:</p>
 		<table>
 			<thead>
 				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
@@ -367,14 +367,14 @@ La llista està buida.
 		</table>
 	</li>
 	<li>
-		<p>También sumar este cociente al valor de la celda actual:</p>
+		<p>També sumar aquest quocient al valor de la cel·la actual:</p>
 		<p><strong>5 + 1 = 6</strong></p>
 	</li>
 	<li>
-		<p>Transferir a la celda, o celdas, de la lista, cuyo valor sea el mayor de entre todas las celdas de la lista (<strong>5</strong>), su valor temporal correspondiente:</p>
+		<p>Transferir a la cel·la, o cel·les, de la llista, amb valor igual al valor més gran d'entre totes les cel·les de la llista (<strong>5</strong>), el seu valor temporal corresponent:</p>
 		<p><strong>BAIX +1,
 				<br/>DRETA +1</strong></p>
-		<p>Y sacarlas de la lista:</p>
+		<p>I treure-les de la llista:</p>
 		<table>
 			<thead>
 				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
@@ -399,11 +399,11 @@ En este caso, la lista no ha quedado vacía, así que se vuelve a la acción 3.
 		<p><strong>6 - 6 = 0</strong></p>
 		<p>Dividir-la, amb divisió entera, entre totes les cel·les de la llista (<strong>2</strong>) i la cel·la actual:</p>
 		<p><strong>6/(2 + 1) = 2</strong></p>
-		<p>El resto de la división (<strong>0</strong>) se devuelve al valor de la celda actual:</p>
+		<p>El residu de la divisió (<strong>0</strong>) es retorna al valor de la cel·la actual:</p>
 		<p><strong>0 + 6%3 = 0</strong></p>
 	</li>
 	<li>
-		<p>Sumar el cociente de la división anterior (<strong>2</strong>) a los valores temporales de cada celda de la lista:</p>
+		<p>Sumar el quocient de la divisió anterior (<strong>2</strong>) als valors temporals de cada cel·la de la llista:</p>
 		<table>
 			<thead>
 				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
@@ -415,14 +415,14 @@ En este caso, la lista no ha quedado vacía, así que se vuelve a la acción 3.
 		</table>
 	</li>
 	<li>
-		<p>También sumar este cociente al valor de la celda actual:</p>
+		<p>També sumar aquest quocient al valor de la cel·la actual:</p>
 		<p><strong>0 + 2 = 2</strong></p>
 	</li>
 	<li>
-		<p>Transferir a la celda, o celdas, de la lista, cuyo valor sea el mayor de entre todas las celdas de la lista (<strong>0</strong>), su valor temporal correspondiente:</p>
+		<p>Transferir a la cel·la, o cel·les, de la llista, amb valor igual al valor més gran d'entre totes les cel·les de la llista (<strong>0</strong>), el seu valor temporal corresponent:</p>
 		<p><strong>DALT +3,
 				<br/>ESQUERRA +3</strong></p>
-		<p>Y sacarlas de la lista</p>
+		<p>I treure-les de la llista</p>
 		<table>
 			<thead>
 				<tr><th>Veïna</th><th>Valor</th><th>Valor temporal</th></tr>
