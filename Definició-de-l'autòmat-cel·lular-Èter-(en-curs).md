@@ -133,11 +133,11 @@ La llista està buida.
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
 	</tr>
 </table>
-<p>Ejecutar las acciones de nuevo:</p>
-<h4>Celda superior con valor 20:</h4>
+<p>Executar les accions de nou:</p>
+<h4>Cel·la de dalt amb valor 20:</h4>
 <ol>
 	<li>
-		<p>En este caso, solo añadimos tres celdas vecinas a la lista, ya que la otra vecina tiene un valor mayor que el de la celda actual (<strong>BAIX: 21</strong>):</p>
+		<p>En aquest cas, només afegim tres cel·les veïnes a la llista, ja que l'altra veïna té un valor major que el de la cel·la actual (<strong>BAIX: 21</strong>):</p>
 		<table>
 			<thead>
 				<tr><th>Veïna</th><th>Valor</th></tr>
@@ -208,8 +208,8 @@ La llista està buida.
 	</li>
 	<li>La llista està buida.</li>
 </ol>
-<p>Para todas las demás celdas con valor 20, las acciones serán equivalentes a las anteriores, solo cambiando las direcciones de las vecinas.</p>
-<h4>Celda central con valor 21:</h4>
+<p>Per a totes les altres cel·les amb valor 20, les accions seran equivalents a les anteriors, només canviant les direccions de les veïnes.</p>
+<h4>Cel·la central amb valor 21:</h4>
 <ol>
 	<li>
 		<p>Fer una llista de les cel·les veïnes, del veïnatge de von Neumann, amb valor menor al de la cel·la actual:</p>
@@ -244,7 +244,7 @@ La llista està buida.
 		<p><strong>21 - 20 = 1</strong></p>
 	</li>
 	<li>
-		<p>Tomar la diferencia entre estos dos valores, restarla del valor de la celda actual:</p>
+		<p>Prendre la diferència entre aquests dos valors, restar-la del valor de la cel·la actual:</p>
 		<p><strong>21 - 1 = 20</strong></p>
 		<p>Dividir-la, amb divisió entera, entre totes les cel·les de la llista (<strong>4</strong>) i la cel·la actual:</p>
 		<p><strong>1/(4 + 1) = 0</strong></p>
@@ -309,7 +309,7 @@ La llista està buida.
 	</tr>
 </table>
 <p>Cabe destacar que las celdas de las esquinas, con valor 10, han recibido 5 de dos de sus vecinas. Estos valores se suman para obtener el valor resultante.</p>
-<p>Ejecutar las acciones de nuevo:</p>
+<p>Executar les accions de nou:</p>
 <h4>Celda de la esquina superior izquierda con valor 10:</h4>
 <ol>
 	<li>
