@@ -245,7 +245,7 @@ La lista está vacía.
 		<p><strong>21 - 20 = 1</strong></p>
 	</li>
 	<li>
-		<p>Tomar la diferencia entre estos dos valores, restarla del valor de la celda actual:</p>
+		<p>Tomar la diferencia entre estos dos valores y restarla del valor de la celda actual:</p>
 		<p><strong>21 - 1 = 20</strong></p>
 		<p>Dividirla, con división entera, entre todas las celdas de la lista (<strong>4</strong>) y la celda actual:</p>
 		<p><strong>1/(4 + 1) = 0</strong></p>
