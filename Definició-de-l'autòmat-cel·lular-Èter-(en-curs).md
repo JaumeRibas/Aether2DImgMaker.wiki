@@ -287,7 +287,7 @@ La llista està buida.
 	</li>
 	<li>La llista està buida.</li>
 </ol>
-<p>En este caso, las acciones no surten ningún efecto.</p>
+<p>En aquest cas, les accions no tenen cap efecte.</p>
 <p>La configuració resultant és la següent:</p>
 
 <h3>Pas 2</h3>
@@ -308,12 +308,12 @@ La llista està buida.
 		<td>&nbsp;</td><td>&nbsp;</td><td>5</td><td>&nbsp;</td><td>&nbsp;</td>
 	</tr>
 </table>
-<p>Cabe destacar que las celdas de las esquinas, con valor 10, han recibido 5 de dos de sus vecinas. Estos valores se suman para obtener el valor resultante.</p>
+<p>Cal destacar que les cel·les dels cantons, amb valor 10, han rebut 5 de dues de les seves veïnes. Aquests valors se sumen per a obtenir el valor resultant.</p>
 <p>Executar les accions de nou:</p>
-<h4>Celda de la esquina superior izquierda con valor 10:</h4>
+<h4>Cel·la del cantó superior esquerra amb valor 10:</h4>
 <ol>
 	<li>
-		<p>En este caso, todas las vecinas tienen menor valor pero con dos valores distintos:</p>
+		<p>En aquest cas, totes les veïnes tenen menor valor però amb dos valors diferents:</p>
 		<table>
 			<thead>
 				<tr><th>Veïna</th><th>Valor</th></tr>
@@ -385,13 +385,11 @@ La llista està buida.
 			</tbody>
 		</table>
 	</li>
-	<li>
-En este caso, la lista no ha quedado vacía, así que se vuelve a la acción 3.
-	</li>
+	<li>En aquest cas, la llista no ha quedat buida, així que es torna a l'acció 3.</li>
 </ol>
 <ol start='3'>
 	<li>
-		<p>Comparar el valor que queda en la celda actual (<strong>6</strong>) amb el valor més gran d'entre totes les cel·les de la llista (<strong>0</strong>):</p>
+		<p>Comparar el valor que queda en la cel·la actual (<strong>6</strong>) amb el valor més gran d'entre totes les cel·les de la llista (<strong>0</strong>):</p>
 		<p><strong>6 - 0 = 6</strong></p>
 	</li>
 	<li>
@@ -434,7 +432,7 @@ En este caso, la lista no ha quedado vacía, así que se vuelve a la acción 3.
 	</li>
 	<li>La llista està buida.</li>
 </ol>
-<p>Ejecutar las acciones para el resto de celdas para obtener la configuración del siguiente paso:</p>
+<p>Executar les accions per a la resta de cel·les per a obtenir la configuració del següent pas:</p>
 
 <h3>Pas 3</h3>
 <table class='seven'>
@@ -460,7 +458,7 @@ En este caso, la lista no ha quedado vacía, así que se vuelve a la acción 3.
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>1</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
 	</tr>
 </table>
-<p>Continuar hasta que el valor esté tan repartido que las acciones no surtan ningún efecto.</p>
+<p>Continuar fins que el valor estigui tan repartit que les accions no tinguin cap efecte.</p>
 
 <h3>Pas 4</h3>
 <table class='nine'>
@@ -586,4 +584,4 @@ En este caso, la lista no ha quedado vacía, así que se vuelve a la acción 3.
 		<td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>1</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td>
 	</tr>
 </table>
-<p>FIN</p>
+<p>FI</p>
