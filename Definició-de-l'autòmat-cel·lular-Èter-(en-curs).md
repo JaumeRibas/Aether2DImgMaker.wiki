@@ -68,7 +68,7 @@ Fer una llista de les cel·les veïnes, del veïnatge de von Neumann, amb valor 
 		<p><strong>101 - 0 = 101</strong></p>
 	</li>
 	<li>
-		<p>Prendre la diferència entre aquests dos valors, restar-la del valor de la cel·la actual:</p>
+		<p>Prendre la diferència entre aquests dos valors i restar-la del valor de la cel·la actual:</p>
 		<p><strong>101 - 101 = 0</strong></p>
 		<p>Dividir-la, amb divisió entera, entre totes les cel·les de la llista (<strong>4</strong>) i la cel·la actual:</p>
 		<p><strong>101/(4 + 1) = 20</strong></p>
@@ -167,7 +167,7 @@ La llista està buida.
 		<p><strong>20 - 0 = 20</strong></p>
 	</li>
 	<li>
-		<p>Prendre la diferència entre aquests dos valors, restar-la del valor de la cel·la actual:</p>
+		<p>Prendre la diferència entre aquests dos valors i restar-la del valor de la cel·la actual:</p>
 		<p><strong>20 - 20 = 0</strong></p>
 		<p>Dividir-la, amb divisió entera, entre totes les cel·les de la llista (<strong>3</strong>) i la cel·la actual:</p>
 		<p><strong>20/(3 + 1) = 5</strong></p>
@@ -244,7 +244,7 @@ La llista està buida.
 		<p><strong>21 - 20 = 1</strong></p>
 	</li>
 	<li>
-		<p>Prendre la diferència entre aquests dos valors, restar-la del valor de la cel·la actual:</p>
+		<p>Prendre la diferència entre aquests dos valors i restar-la del valor de la cel·la actual:</p>
 		<p><strong>21 - 1 = 20</strong></p>
 		<p>Dividir-la, amb divisió entera, entre totes les cel·les de la llista (<strong>4</strong>) i la cel·la actual:</p>
 		<p><strong>1/(4 + 1) = 0</strong></p>
@@ -345,7 +345,7 @@ La llista està buida.
 		<p><strong>10 - 5 = 5</strong></p>
 	</li>
 	<li>
-		<p>Prendre la diferència entre aquests dos valors, restar-la del valor de la cel·la actual:</p>
+		<p>Prendre la diferència entre aquests dos valors i restar-la del valor de la cel·la actual:</p>
 		<p><strong>10 - 5 = 5</strong></p>
 		<p>Dividir-la, amb divisió entera, entre totes les cel·les de la llista (<strong>4</strong>) i la cel·la actual:</p>
 		<p><strong>5/(4 + 1) = 1</strong></p>
@@ -395,7 +395,7 @@ En este caso, la lista no ha quedado vacía, así que se vuelve a la acción 3.
 		<p><strong>6 - 0 = 6</strong></p>
 	</li>
 	<li>
-		<p>Prendre la diferència entre aquests dos valors, restar-la del valor de la cel·la actual:</p>
+		<p>Prendre la diferència entre aquests dos valors i restar-la del valor de la cel·la actual:</p>
 		<p><strong>6 - 6 = 0</strong></p>
 		<p>Dividir-la, amb divisió entera, entre totes les cel·les de la llista (<strong>2</strong>) i la cel·la actual:</p>
 		<p><strong>6/(2 + 1) = 2</strong></p>
