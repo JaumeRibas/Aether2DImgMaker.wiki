@@ -6,7 +6,7 @@
 <ol>
 	<li>Fer una llista de les cel·les veïnes, del veïnatge de von Neumann, amb valor menor al de la cel·la actual. Si cap cel·la compleix aquesta condició, no executar cap més acció.</li>
 	<li>Crear un valor temporal per a cada cel·la de la llista anterior, inicialitzat a zero.</li>
-	<li>Comparar el valor de la cel·la actual amb el major valor d'entre totes les cel·les de la llista.</li>
+	<li>Comparar el valor de la cel·la actual amb el valor més gran d'entre totes les cel·les de la llista.</li>
 	<li>Prendre la diferència entre aquests dos valors, restar-la del valor de la cel·la actual i dividir-la, amb divisió entera, entre totes les cel·les de la llista i la cel·la actual. El residu de la divisió es retorna al valor de la cel·la actual.</li>
 	<li>Sumar el quocient de la divisió anterior als valors temporals de cada cel·la de la llista.</li>
 	<li>També sumar aquest quocient al valor de la cel·la actual.</li>
@@ -137,7 +137,7 @@ La llista està buida.
 <h4>Cel·la de dalt amb valor 20:</h4>
 <ol>
 	<li>
-		<p>En aquest cas, només afegim tres cel·les veïnes a la llista, ja que l'altra veïna té un valor major que el de la cel·la actual (<strong>BAIX: 21</strong>):</p>
+		<p>En aquest cas, només afegim tres cel·les veïnes a la llista, ja que l'altra veïna té un valor més gran que el de la cel·la actual (<strong>BAIX: 21</strong>):</p>
 		<table>
 			<thead>
 				<tr><th>Veïna</th><th>Valor</th></tr>
