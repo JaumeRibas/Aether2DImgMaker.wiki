@@ -14,7 +14,7 @@
 	<li>Si la llista no ha quedat buida, tornar a l'acció 3. Cal destacar que el valor de la cel·la actual pot haver-se reduït, mentre que el valor de les cel·les que queden a la llista no ha canviat. Només els seus valors temporals poden haver augmentat.</li>
 </ol>
 <p>Els valors de les cel·les de la quadrícula, en el següent pas del model, són el resultat de sumar al valor restant de cadascuna, els valors que els han transferit les seves cel·les veïnes.</p>
-<p>Ja que el valor que una cel·la transfereix a una de les seves veïnes depèn dels valors de les seves altres veïnes, no n'hi ha prou amb només conèixer el valor d'una cel·la i el seu veïnatge de von Neumann, en un pas donat, per a calcular el valor que aquesta cel·la tindrà en el següent pas.</p>
+<p>Ja que el valor que una cel·la transfereix a una de les seves veïnes depèn dels valors de les seves altres veïnes, no n'hi ha prou amb només conèixer el valor d'una cel·la i el seu veïnatge de von Neumann, en un pas concret, per a calcular el valor que aquesta cel·la tindrà en el següent pas.</p>
 
 <h2>Exemple en 2D:</h2>
 
