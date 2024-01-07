@@ -1,4 +1,4 @@
-<h1>Spread Integer Value</h1>
+<h1>Sunflower (formerly Spread Integer Value)</h1>
 <p>Cellular automaton that spreads an integer value over a grid.</p>
 
 <h2>Definition:</h2>
