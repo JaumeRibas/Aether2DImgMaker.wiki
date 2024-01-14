@@ -30,10 +30,10 @@ The algorithm effectively ends once all cells have a value too small to divide.<
 </table>
 
 <p>
-Divide the 32 between its cell and its neighboring cells (up, down, left, right and center).<br/>
-&nbsp;32/5 = 6<br/>
-Place the result at each cell, and add the remaining 2 to the center value.<br/>
-&nbsp;6+2 = 8</p>
+Divide the 32 between its cell and its neighboring cells (up, down, left, right and center):</p>
+<p>32/5 = 6</p>
+<p>Place the result at each cell, and add the remaining 2 to the center value:</p>
+<p>6 + 2 = 8</p>
 
 <h3>Step 2</h3>
 <table class='five'>
@@ -45,13 +45,11 @@ Place the result at each cell, and add the remaining 2 to the center value.<br/>
 </table>
 
 <p>
-Repeat the process for every cell, adding up the values that collide.<br/>
-The new value at any given cell results from adding up the quotient of the division<br/>
-of its four neighbors, the quotient of its own division and the remainder of its own division.<br/>
-For example, for the center cell:<br/> 
-&nbsp;4*6/5 + 8/5 + 8%5 = 4 + 1 + 3 = 8<br/><br/>
-At this step all values, but the center 8, are less than 5.
-</p>
+Repeat the process for every cell, adding up the values that collide.</p>
+<p>The new value at any given cell results from adding up the quotient of the division of its four neighbors, the quotient of its own division and the remainder of its own division.
+For example, for the center cell:</p> 
+<p>4×6/5 + 8/5 + 8%5 = 4 + 1 + 3 = 8</p>
+<p>At this step all values, but the center 8, are less than 5.</p>
 
 <h3>Step 3</h3>
 <table class='five'>
@@ -64,6 +62,6 @@ At this step all values, but the center 8, are less than 5.
 
 <p>
 Finally, divide the center 8. 
-Add the resulting 1 to its neighbors and leave the remaining 3 plus a 1 at the center.<br/>
-Since all cells now have a value less than 5, we consider this the last step.
+Add the resulting 1 to its neighbors and leave the remaining 3 plus a 1 at the center.</p>
+<p>Since all cells now have a value less than 5, we consider this the last step.
 </p>
