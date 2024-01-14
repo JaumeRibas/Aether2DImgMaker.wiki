@@ -40,7 +40,7 @@ Los valores que van a parar a la misma celda se suman. El proceso termina una ve
 <tr><td>&nbsp;</td><td>&nbsp;</td><td>1</td><td>&nbsp;</td><td>&nbsp;</td></tr>
 </table>
 
-<p>Repetir el proceso para cada celda, sumando los valores van a parar a la misma celda.</p>
+<p>Repetir el proceso para cada celda, sumando los valores que van a parar a la misma celda.</p>
 <p>El nuevo valor de una celda dada es el resultado de sumar el cociente de la división de sus cuatro vecinas, el cociente de su propia división y el resto de su propia división.
 Por ejemplo, para la celda central:</p> 
 <p>4×6/5 + 8/5 + 8%5 = 4 + 1 + 3 = 8</p>
